@@ -1,22 +1,26 @@
 # Claude + Gemini + Grok
 
-Sí se puede trabajar con varias IA, y conviene: cada una tiene fortalezas. Claude no las maneja directamente, así que vos sos el puente (copiar y pegar), o este repo hace de memoria compartida con el archivo `CONTEXTO.md`. Claude queda como el que decide, verifica y ejecuta.
+**Respuesta corta:** hoy Claude no tiene un conector oficial para hablar con Grok ni con Gemini, y en tu cuenta no hay ninguno instalado. Igual se puede, de tres formas. La tercera es la que convierte a Gemini y Grok en "herramientas" que Claude llama solo.
+
+| Forma | Cómo funciona | Esfuerzo | Calidad |
+| --- | --- | --- | --- |
+| **1. Puente manual** | Claude te escribe el prompt, vos lo pegás en Gemini o Grok y traés la respuesta | Nada que instalar | Buena, pero copiás y pegás |
+| **2. Navegador integrado** | Claude abre grok.com o gemini.google.com en el navegador de la app (donde ya tenés sesión), escribe la pregunta y lee la respuesta | Nada que instalar; pide permiso por sitio | Muy buena para consultas puntuales |
+| **3. Conector propio (MCP)** | Un pequeño servidor con tus claves de API de xAI y Google expone herramientas `preguntar_grok`, `preguntar_gemini` y `segunda_opinion`. Lo agregás como conector personalizado en claude.ai o en Claude Code | Una vez: claves de API + publicar el servidor (Cloudflare, que ya usás) | La mejor: Claude las consulta solo, en paralelo |
+
+> [!TIP]
+> Recomendación: empezá ya con la forma 2 y pedile a Claude que te construya la forma 3 en tu Cloudflare. Ya tenés en el repo de sinestesia un Worker que guarda una clave de IA en el servidor: es la misma idea.
 
 ## Quién hace qué
 
 | IA | Úsala para |
 | --- | --- |
-| **Claude** | Estrategia, código de la web y simuladores, guiones, documentos, ejecutar con tus conectores, verificar lo que traen las otras |
-| **Gemini** | Ecosistema Google y YouTube, análisis de videos largos, imágenes y video con los modelos de Google |
-| **Grok** | Lo que se habla ahora en X: tendencias, noticias del petróleo y reacciones en tiempo real |
-| **Otras** (ChatGPT, Perplexity) | Segunda o tercera opinión, búsquedas rápidas con fuentes |
+| **Claude** | Estrategia, código de la web y simuladores, guiones, documentos, ejecutar con tus conectores, verificar y decidir |
+| **Gemini** | Ecosistema Google y YouTube, análisis de videos largos, imágenes y video con modelos de Google |
+| **Grok** | Lo que se habla ahora en X: tendencias, noticias del petróleo, reacciones en tiempo real; también Grok Imagine para imágenes |
+| **Grok Bot** (app que tenés en la Mac) | Tareas en tu computadora con Grok, en paralelo a Claude, en otra carpeta |
 
-## El método puente
-
-1. Pedile a Claude el prompt para la otra IA.
-2. Pegalo en la otra IA junto con `CONTEXTO.md`.
-3. Copiá la respuesta y volvé a Claude.
-4. Claude verifica, filtra y lo convierte en trabajo terminado.
+## Forma 1: puente manual
 
 ```prompt
 Escribime el prompt ideal para que Grok me traiga las tendencias y noticias de esta semana sobre Vaca Muerta, petróleo en Argentina y RIGI, con links. Decime qué tengo que traerte de vuelta.
@@ -26,33 +30,73 @@ Escribime el prompt ideal para que Grok me traiga las tendencias y noticias de e
 Esto dijo [Gemini/Grok]: [pegar]. Verificá los datos con fuentes actuales, quedate con lo útil y convertilo en 5 guiones para mis redes.
 ```
 
+## Forma 2: Claude usa Grok y Gemini en el navegador
+
+Claude abre la web de la otra IA en el navegador integrado de la app de escritorio, con tu sesión iniciada, escribe el pedido y lee la respuesta.
+
 ```prompt
-Segunda opinión: te pego lo que propuso [Gemini/Grok] para [tema]. Compará con lo que propusiste vos, decime en qué tiene razón, en qué se equivoca y armá la versión final mejor que las dos.
+Abrí grok.com en el navegador integrado y preguntale: "[pregunta]". Leé la respuesta completa, verificá los datos clave con búsqueda web y traeme un resumen con lo que coincide, lo que no y tu conclusión.
 ```
+
+```prompt
+Segunda opinión triple sobre [tema]: armá tu propuesta, después abrí gemini.google.com y grok.com en el navegador integrado, haceles la misma pregunta a cada uno y compará las tres respuestas en una tabla. Quedate con lo mejor y armá la versión final.
+```
+
+```prompt
+Abrí gemini.google.com y pedile que analice este video de YouTube: [link]. Traeme la estructura segundo a segundo, el hook y 5 ideas para un video mejor para mi canal.
+```
+
+> [!INFO]
+> La primera vez el navegador te pide aprobar cada sitio. No uses la cuenta de otra persona, y no le pidas a Claude que acepte términos nuevos de esos servicios: eso lo hacés vos.
+
+## Forma 3: tu propio conector de IA (MCP)
+
+Un servidor MCP es un "enchufe" que le da a Claude herramientas nuevas. Con tus claves de API (xAI para Grok y Google AI Studio para Gemini) se arma uno chico en Cloudflare Workers. Después lo agregás en claude.ai como **conector personalizado** y aparece como cualquier otro conector. También sirve en Claude Code (`claude mcp add`) y en Grok, que acepta conectores MCP propios.
+
+Lo que hace falta:
+
+- [ ] Clave de API de xAI (console.x.ai) y de Google AI Studio (Gemini)
+- [ ] Repo nuevo, por ejemplo `ia-puente`
+- [ ] Publicarlo en tu Cloudflare con las claves como secretos (nunca en el código)
+- [ ] Protegerlo con una clave propia para que nadie más lo use
+- [ ] Agregarlo en claude.ai como conector personalizado
+
+```prompt
+Creá en un repo nuevo [ia-puente] un servidor MCP remoto en Cloudflare Workers (TypeScript) con tres herramientas: preguntar_grok, preguntar_gemini y segunda_opinion (manda el mismo prompt a ambos en paralelo y devuelve las respuestas lado a lado). Las claves XAI_API_KEY y GEMINI_API_KEY van como secretos de wrangler, nunca en el código. Protegelo con un token propio, poné límite diario de uso, pruebas, README en español y los pasos para agregarlo como conector personalizado en claude.ai y en Claude Code. Abrí PR, no publiques sin mi OK.
+```
+
+Después, con el conector andando:
+
+```prompt
+Usá segunda_opinion para preguntarles a Grok y Gemini [pregunta]. Compará con tu propia respuesta, marcá en qué discrepan y verificá con búsqueda web lo que no coincida.
+```
+
+> [!WARN]
+> Las APIs de xAI y Google cobran por uso. Poné un límite de gasto en cada consola y un tope diario en el servidor.
+
+## La memoria compartida
+
+El archivo [`CONTEXTO.md`](https://github.com/rjrm84/claude-vacamuertaen3d/blob/main/CONTEXTO.md) de este repo resume la marca, los productos, las reglas y el objetivo. Pegalo al empezar con otra IA (formas 1 y 2) o hacé que el conector lo mande como contexto (forma 3).
 
 ## Prompts para usar en las otras IA
 
-### Para Gemini (YouTube y video)
-
+### Gemini (YouTube y video)
 ```prompt
 [Pegar CONTEXTO.md]. Analizá este video de YouTube: [link]. Dame la estructura segundo a segundo, el hook, los momentos de mayor retención probable y 5 ideas para un video mejor para mi canal. Respondé en una tabla.
 ```
 
-### Para Grok (tiempo real en X)
-
+### Grok (tiempo real en X)
 ```prompt
 [Pegar CONTEXTO.md]. ¿Qué se está diciendo hoy en X sobre Vaca Muerta, fractura, RIGI e inversiones petroleras en Argentina? Dame las 10 conversaciones más activas con links, el tono y 3 ángulos de video que nadie está cubriendo.
 ```
 
-### Para cualquier IA (benchmark rápido)
-
+### Cualquier IA (benchmark rápido)
 ```prompt
 [Pegar CONTEXTO.md]. Estas son cuentas que compiten conmigo: [links]. ¿Qué hacen mejor que yo? Dame 5 ideas concretas para superarlas en 30 días.
 ```
 
-## La memoria compartida
+## Para que no se pisen
 
-El archivo [`CONTEXTO.md`](https://github.com/rjrm84/claude-vacamuertaen3d/blob/main/CONTEXTO.md) de este repo resume la marca, los productos, las reglas y el objetivo. Pegalo al empezar cualquier charla con otra IA para que arranque sabiendo lo mismo que Claude.
-
-> [!TIP]
-> Lo que decidas con otra IA, traelo a Claude y pedile "guardá esta decisión": así queda en la memoria y en el Proyecto, que es tu fuente única de verdad.
+- **Un agente por carpeta:** si Grok Bot está trabajando en una carpeta, no abras Claude Code en la misma a la vez.
+- **Claude decide:** lo que digan Gemini o Grok se verifica antes de publicar.
+- **Lo decidido se guarda en Claude:** "guardá esta decisión" para que quede en la memoria y en el Proyecto.

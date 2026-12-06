@@ -18,6 +18,13 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ## Historial
 
+### 6 de diciembre de 2026: guía ampliada
+
+- Auditoría de todos los repos activos con las necesidades ordenadas por impacto y su prompt.
+- Páginas nuevas: Auditoría y necesidades, Cosas nuevas que podés hacer, Tus plugins (ECC, claude-mem, GateGuard, Lyra, Grok Bot), Claude Code, Meta Business Suite e Instagram, Google Play Console.
+- Claude + Gemini + Grok reescrita: tres formas reales de usarlos (puente manual, navegador integrado y conector propio MCP).
+- Armador de prompts con nuevas áreas y conectores.
+
 ### 6 de diciembre de 2026: tercer simulador
 
 - El tercer simulador se llama MAQUIN4: actualizado en instrucciones del Proyecto, contexto para otras IA, armador y prompts.

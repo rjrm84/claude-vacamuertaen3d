@@ -33,13 +33,13 @@
 Trabajá dentro del Proyecto vacamuertaen3d con las [instrucciones](#/proyecto) pegadas. Además, la memoria ya tiene los datos principales de la marca.
 
 **¿Cómo veo las skills que tengo?**
-Escribí `/` en el chat o preguntá "listame mis skills". Ver [Skills](#/skills).
+Escribí `/` en el chat o preguntá "listame mis skills". Lo que instalaste con `/plugin` en la terminal (como ECC) solo aparece en Claude Code en tu Mac. Ver [Tus plugins](#/plugins-locales).
 
 **¿Cómo limpio la memoria?**
 "Olvidá [tema]" para un dato, "borrá todo lo de [tema]" para un tema. Para apagarla del todo, la opción *Generar memoria a partir del historial de chats* en la configuración. Ver [Memoria](#/memoria).
 
 **¿Puedo usar Gemini o Grok junto con Claude?**
-Sí, con el método puente y el archivo CONTEXTO.md. Ver [Claude + Gemini + Grok](#/otras-ias).
+No hay conector oficial, pero sí hay tres formas: copiar y pegar con el archivo CONTEXTO.md, que Claude los use en el navegador integrado, o un conector propio (MCP) con tus claves de API. Ver [Claude + Gemini + Grok](#/otras-ias).
 
 **¿Por qué Claude me pide confirmación?**
 Antes de enviar, publicar, comprar o borrar, siempre confirma. Es a propósito. Ver [Límites](#/seguridad).

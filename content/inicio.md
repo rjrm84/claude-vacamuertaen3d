@@ -28,6 +28,12 @@ Claude rinde de verdad cuando el contexto vive en lugares fijos y tus mensajes s
 ## Atajos de esta guía
 
 <div class="grid">
+<a class="card" href="#/auditoria"><div class="ic">🔍</div><h3>Auditoría del proyecto</h3><p>Tus repos revisados: necesidades y prompts.</p></a>
+<a class="card" href="#/nuevas-ideas"><div class="ic">🚀</div><h3>Cosas nuevas</h3><p>Ideas para crecer, de rápidas a grandes.</p></a>
+<a class="card" href="#/plugins-locales"><div class="ic">🧰</div><h3>Tus plugins (ECC)</h3><p>Qué tenés instalado y cómo usarlo.</p></a>
+<a class="card" href="#/otras-ias"><div class="ic">🤝</div><h3>Grok y Gemini</h3><p>Tres formas de usarlos desde Claude.</p></a>
+<a class="card" href="#/meta-suite"><div class="ic">📊</div><h3>Meta Business Suite</h3><p>Instagram, monetización y DMs.</p></a>
+<a class="card" href="#/play-console"><div class="ic">📲</div><h3>Play Console</h3><p>Tus simuladores en Play Store.</p></a>
 <a class="card" href="#/proyecto"><div class="ic">📁</div><h3>Configurar el Proyecto</h3><p>El texto de instrucciones listo para pegar.</p></a>
 <a class="card" href="#/armador"><div class="ic">🛠️</div><h3>Armador de prompts</h3><p>Completá campos y obtené un prompt profesional.</p></a>
 <a class="card" href="#/ideas"><div class="ic">💡</div><h3>Ideas y benchmark</h3><p>Anotá ideas y pegá links de la competencia.</p></a>
