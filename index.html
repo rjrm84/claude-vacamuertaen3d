@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía Claude · vacamuertaen3d</title>
+<meta name="description" content="Documentación completa para usar Claude en vacamuertaen3d: prompts, skills, conectores, memoria, automatización y monetización.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f2a93b'/%3E%3Cpath d='M14 44h36M18 38h28M22 32h20M26 14l6 12 6-12' stroke='%230e1116' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<style>
+:root{
+  --bg:#0d1117;--bg2:#11161e;--panel:#161c26;--panel2:#1c2431;--line:#263142;
+  --text:#e6e9ef;--muted:#9aa6b8;--faint:#6b778a;
+  --accent:#f2a93b;--accent2:#ffcf7a;--teal:#3fc1b0;--red:#ef6b6b;--blue:#6aa8ff;
+  --code:#0a0e14;--shadow:0 10px 30px rgba(0,0,0,.35);
+  --r:12px;--sidebar:280px;--toc:220px;--top:60px;
+  --font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;
+  --mono:ui-monospace,"JetBrains Mono","SFMono-Regular",Menlo,Consolas,monospace;
+}
+[data-theme=light]{
+  --bg:#f7f6f2;--bg2:#efede7;--panel:#ffffff;--panel2:#f3f1ec;--line:#e2ded4;
+  --text:#1b1f27;--muted:#5b6474;--faint:#8b93a1;--code:#f4f2ec;--shadow:0 10px 30px rgba(30,30,20,.12);
+  --accent:#c97a06;--accent2:#a86200;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(var(--top) + 16px)}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 var(--font);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;color:inherit}
+kbd{font:12px var(--mono);border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:1px 6px;color:var(--muted);background:var(--panel2)}
+
+/* Top bar */
+.top{position:fixed;inset:0 0 auto 0;height:var(--top);display:flex;align-items:center;gap:14px;padding:0 18px;
+  background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:30}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px;color:var(--text);white-space:nowrap}
+.brand:hover{text-decoration:none}
+.logo{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--accent),#d9761a);display:grid;place-items:center;color:#0e1116;font-weight:900;font-size:15px}
+.brand small{display:block;font-weight:500;color:var(--muted);font-size:12px;margin-top:-3px}
+.searchbtn{flex:1;max-width:520px;margin-left:auto;display:flex;align-items:center;gap:10px;padding:9px 14px;border-radius:10px;
+  background:var(--panel);border:1px solid var(--line);color:var(--muted);cursor:pointer;text-align:left}
+.searchbtn:hover{border-color:var(--accent)}
+.searchbtn span{flex:1}
+.searchbtn i{font-style:normal}
+.iconbtn{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:var(--panel);cursor:pointer;display:grid;place-items:center}
+.iconbtn:hover{border-color:var(--accent)}
+.menubtn{display:none}
+.toplinks{display:flex;gap:4px}
+.toplinks a{padding:7px 10px;border-radius:8px;color:var(--muted);font-size:14px;font-weight:500}
+.toplinks a:hover,.toplinks a.on{background:var(--panel);color:var(--text);text-decoration:none}
+
+/* Layout */
+.wrap{display:grid;grid-template-columns:var(--sidebar) minmax(0,1fr) var(--toc);padding-top:var(--top);min-height:100vh}
+.side{position:sticky;top:var(--top);height:calc(100vh - var(--top));overflow:auto;padding:18px 12px 40px 18px;border-right:1px solid var(--line)}
+.side h4{margin:18px 8px 6px;font-size:11.5px;text-transform:uppercase;letter-spacing:1.1px;color:var(--faint)}
+.side a{display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:8px;color:var(--muted);font-size:14.5px}
+.side a:hover{background:var(--panel);color:var(--text);text-decoration:none}
+.side a.on{background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);font-weight:600}
+.side .ico{width:18px;text-align:center;opacity:.9}
+main{min-width:0;padding:34px 48px 80px}
+.doc{max-width:860px;margin:0 auto}
+.toc{position:sticky;top:var(--top);height:calc(100vh - var(--top));overflow:auto;padding:30px 16px;font-size:13.5px}
+.toc h5{margin:0 0 8px;font-size:11.5px;text-transform:uppercase;letter-spacing:1.1px;color:var(--faint)}
+.toc a{display:block;padding:4px 10px;border-left:2px solid var(--line);color:var(--muted)}
+.toc a.h3{padding-left:22px;font-size:13px}
+.toc a.on{border-color:var(--accent);color:var(--text)}
+.toc a:hover{text-decoration:none;color:var(--text)}
+
+/* Doc typography */
+.crumbs{font-size:13px;color:var(--faint);margin-bottom:6px}
+.doc h1{font-size:2.3rem;line-height:1.15;margin:.1em 0 .35em;letter-spacing:-.5px}
+.doc h2{font-size:1.5rem;margin:2.2em 0 .6em;padding-top:.3em;border-top:1px solid var(--line);letter-spacing:-.2px}
+.doc h3{font-size:1.15rem;margin:1.8em 0 .5em}
+.doc h2 .anchor,.doc h3 .anchor{opacity:0;margin-left:8px;font-size:.8em;color:var(--faint)}
+.doc h2:hover .anchor,.doc h3:hover .anchor{opacity:1}
+.doc p,.doc li{color:color-mix(in srgb,var(--text) 92%,var(--muted))}
+.doc strong{color:var(--text)}
+.doc ul,.doc ol{padding-left:1.4em}
+.doc li{margin:.3em 0}
+.doc li::marker{color:var(--accent)}
+.doc hr{border:0;border-top:1px solid var(--line);margin:2em 0}
+.doc blockquote{margin:1.4em 0;padding:14px 18px;border-left:3px solid var(--accent);background:var(--panel);border-radius:0 var(--r) var(--r) 0}
+.doc blockquote p{margin:.2em 0}
+.tw{margin:1.4em 0;border:1px solid var(--line);border-radius:var(--r);overflow-x:auto}
+.doc table{width:100%;border-collapse:separate;border-spacing:0;font-size:14.5px}
+.doc thead th{background:var(--panel2);text-align:left;font-weight:600}
+.doc th,.doc td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.doc tbody tr:last-child td{border-bottom:0}
+.doc tbody tr:hover td{background:color-mix(in srgb,var(--panel) 70%,transparent)}
+.doc code{font:13.5px var(--mono);background:var(--panel2);border:1px solid var(--line);padding:1px 6px;border-radius:6px}
+.doc pre{position:relative;background:var(--code);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;overflow:auto;margin:1.2em 0}
+.doc pre code{background:none;border:0;padding:0;font-size:13.5px;line-height:1.6;white-space:pre-wrap}
+.ph{color:var(--accent2);background:color-mix(in srgb,var(--accent) 14%,transparent);border-radius:4px;padding:0 2px}
+.copy{position:absolute;top:10px;right:10px;padding:5px 10px;font-size:12.5px;border-radius:8px;border:1px solid var(--line);background:var(--panel);cursor:pointer;color:var(--muted)}
+.copy:hover{color:var(--text);border-color:var(--accent)}
+.copy.ok{color:var(--teal);border-color:var(--teal)}
+
+/* Prompt card */
+.prompt{border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 7%,var(--panel)),var(--panel));border-radius:var(--r);margin:1.2em 0;overflow:hidden}
+.prompt header{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+.prompt header b{color:var(--accent);font-weight:700;letter-spacing:.3px;text-transform:uppercase;font-size:11.5px}
+.prompt header .sp{flex:1}
+.prompt pre{margin:0;border:0;border-radius:0;background:transparent}
+.prompt .copy{position:static}
+
+/* Callouts */
+.callout{display:flex;gap:12px;padding:14px 16px;border-radius:var(--r);border:1px solid var(--line);background:var(--panel);margin:1.2em 0}
+.callout .ci{font-size:18px;line-height:1.4}
+.callout.tip{border-color:color-mix(in srgb,var(--teal) 45%,var(--line))}
+.callout.warn{border-color:color-mix(in srgb,var(--red) 45%,var(--line))}
+.callout.info{border-color:color-mix(in srgb,var(--blue) 45%,var(--line))}
+.callout p{margin:.15em 0}
+
+/* Tags */
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:.2em 0 1.4em}
+.tag{font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--panel);border:1px solid var(--line);color:var(--muted);cursor:pointer}
+.tag:hover,.tag.on{border-color:var(--accent);color:var(--accent);text-decoration:none}
+
+/* Cards grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:1.4em 0}
+.card{display:block;padding:18px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line);color:var(--text);transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px);text-decoration:none;box-shadow:var(--shadow)}
+.card .ic{font-size:22px}
+.card h3{margin:.4em 0 .2em;font-size:1.02rem}
+.card p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+.hero{padding:28px;border-radius:18px;margin-bottom:10px;border:1px solid var(--line);
+  background:radial-gradient(1200px 300px at 0% 0%,color-mix(in srgb,var(--accent) 20%,transparent),transparent),radial-gradient(800px 300px at 100% 100%,color-mix(in srgb,var(--teal) 14%,transparent),transparent),var(--panel)}
+.hero h1{margin-top:0}
+.hero p{font-size:1.08rem;color:var(--muted);max-width:640px}
+.cta{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:10px;background:var(--accent);color:#14100a;font-weight:700;margin:6px 8px 0 0}
+.cta.alt{background:var(--panel2);color:var(--text);border:1px solid var(--line)}
+.cta:hover{text-decoration:none;filter:brightness(1.07)}
+
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:56px}
+.pager a{flex:1;padding:14px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);color:var(--text)}
+.pager a:hover{border-color:var(--accent);text-decoration:none}
+.pager small{display:block;color:var(--faint);font-size:12px}
+.pager .nx{text-align:right}
+.meta{margin-top:40px;font-size:13px;color:var(--faint)}
+
+/* Task checkboxes */
+.doc li.task{list-style:none;margin-left:-1.3em}
+.doc li.task input{accent-color:var(--accent);margin-right:8px;transform:scale(1.15)}
+
+/* Search modal */
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:flex-start;justify-content:center;padding:9vh 16px;z-index:60}
+.modal.open{display:flex}
+.sbox{width:100%;max-width:720px;background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+.sbox input{width:100%;padding:18px 20px;font:17px var(--font);background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--text);outline:none}
+.sres{max-height:60vh;overflow:auto;padding:8px}
+.sres a{display:block;padding:10px 12px;border-radius:10px;color:var(--text)}
+.sres a.sel,.sres a:hover{background:var(--panel2);text-decoration:none}
+.sres .t{font-weight:600}
+.sres .t small{color:var(--faint);font-weight:500;margin-left:6px}
+.sres .s{font-size:13.5px;color:var(--muted);margin-top:2px}
+.sres mark{background:color-mix(in srgb,var(--accent) 30%,transparent);color:inherit;border-radius:3px;padding:0 1px}
+.sfoot{display:flex;gap:14px;padding:10px 16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint)}
+.sempty{padding:22px;color:var(--muted);text-align:center}
+.quick{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px}
+
+/* Tools: library + builder */
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:1em 0}
+.field{display:flex;flex-direction:column;gap:6px;margin:12px 0}
+.field label{font-size:13px;font-weight:600;color:var(--muted)}
+.field input,.field select,.field textarea,.toolbar input,.toolbar select{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--text);font:15px var(--font);outline:none}
+.toolbar input{flex:1;min-width:200px;width:auto}
+.toolbar select{width:auto}
+.field textarea{min-height:80px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus,.toolbar input:focus{border-color:var(--accent)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.checks{display:flex;flex-wrap:wrap;gap:8px}
+.checks label{display:flex;align-items:center;gap:6px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;font-size:13.5px;cursor:pointer;color:var(--muted);font-weight:500}
+.checks input{accent-color:var(--accent)}
+.count{font-size:13px;color:var(--faint)}
+.empty{padding:30px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--r)}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(30px);opacity:0;background:var(--panel2);border:1px solid var(--line);padding:10px 16px;border-radius:10px;transition:.2s;z-index:70;font-size:14px}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.loading{color:var(--muted);padding:40px 0}
+
+/* Responsive */
+@media (max-width:1180px){.wrap{grid-template-columns:var(--sidebar) minmax(0,1fr)}.toc{display:none}}
+@media (max-width:860px){
+  .wrap{grid-template-columns:1fr}
+  .side{position:fixed;left:0;top:var(--top);width:86vw;max-width:320px;background:var(--bg);z-index:40;transform:translateX(-105%);transition:.2s;box-shadow:var(--shadow)}
+  .side.open{transform:none}
+  .menubtn{display:grid}
+  main{padding:24px 18px 70px}
+  .toplinks{display:none}
+  .searchbtn kbd,.brand small,.searchbtn span{display:none}
+  .searchbtn{flex:0 0 auto;width:38px;height:38px;padding:0;justify-content:center}
+  .two{grid-template-columns:1fr}
+  .doc h1{font-size:1.8rem}
+}
+@media print{.top,.side,.toc,.pager,.copy{display:none!important}.wrap{display:block;padding:0}main{padding:0}}
+</style>
+</head>
+<body>
+<header class="top">
+  <button class="iconbtn menubtn" id="menuBtn" aria-label="Menú">☰</button>
+  <a class="brand" href="#/inicio"><span class="logo">VM</span><span>Guía Claude<small>vacamuertaen3d</small></span></a>
+  <nav class="toplinks">
+    <a href="#/ideas" data-top="ideas">Ideas</a>
+    <a href="#/prompts" data-top="prompts">Prompts</a>
+    <a href="#/armador" data-top="armador">Armador</a>
+    <a href="#/temas" data-top="temas">Temas</a>
+    <a href="#/novedades" data-top="novedades">Novedades</a>
+  </nav>
+  <button class="searchbtn" id="searchBtn" aria-label="Buscar"><i>🔎</i><span>Buscar en la guía…</span><kbd>Ctrl K</kbd></button>
+  <button class="iconbtn" id="themeBtn" aria-label="Cambiar tema" title="Claro / oscuro">🌓</button>
+</header>
+
+<div class="wrap">
+  <aside class="side" id="side"></aside>
+  <main><article class="doc" id="doc"><div class="loading">Cargando la guía…</div></article></main>
+  <aside class="toc" id="toc"></aside>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-label="Buscar">
+  <div class="sbox">
+    <input id="q" placeholder="Buscá: memoria, TikTok, monetizar, skills, Gemini, ahorro…" autocomplete="off">
+    <div class="quick" id="quick"></div>
+    <div class="sres" id="sres"></div>
+    <div class="sfoot"><span><kbd>↑</kbd> <kbd>↓</kbd> moverse</span><span><kbd>Enter</kbd> abrir</span><span><kbd>Esc</kbd> cerrar</span></div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const store={get(k,d){try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let DOCS=null, PAGES={}, ORDER=[], CONTENT={}, INDEX=[], PROMPTS=[];
+
+/* theme */
+const applyTheme=t=>{document.documentElement.dataset.theme=t;store.set("theme",t)};
+applyTheme(store.get("theme", matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));
+$("#themeBtn").onclick=()=>applyTheme(document.documentElement.dataset.theme==="light"?"dark":"light");
+$("#menuBtn").onclick=()=>$("#side").classList.toggle("open");
+
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),1600)}
+function copyText(txt,btn){
+  const done=()=>{if(btn){btn.textContent="✓ Copiado";btn.classList.add("ok");setTimeout(()=>{btn.textContent="Copiar";btn.classList.remove("ok")},1500)}toast("Prompt copiado. Pegalo en Claude.")};
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(txt).then(done,()=>fallback())}else fallback();
+  function fallback(){const ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand("copy")}catch(e){}ta.remove();done()}
+}
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const slug=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+
+/* load */
+async function boot(){
+  try{
+    DOCS=await (await fetch("docs.json",{cache:"no-cache"})).json();
+  }catch(e){$("#doc").innerHTML='<div class="empty">No se pudo cargar docs.json. Abrí la guía desde GitHub Pages (no como archivo local).</div>';return}
+  DOCS.sections.forEach(sec=>sec.pages.forEach(p=>{p.section=sec.title;PAGES[p.id]=p;ORDER.push(p.id)}));
+  renderSide();
+  await Promise.all(ORDER.map(async id=>{
+    try{CONTENT[id]=await (await fetch("content/"+PAGES[id].file,{cache:"no-cache"})).text()}catch(e){CONTENT[id]="# "+PAGES[id].title+"\n\nNo se pudo cargar esta página."}
+  }));
+  buildIndex();
+  route();
+}
+
+function renderSide(){
+  let h="";
+  DOCS.sections.forEach(sec=>{
+    h+=`<h4>${esc(sec.title)}</h4>`;
+    sec.pages.forEach(p=>h+=`<a href="#/${p.id}" data-id="${p.id}"><span class="ico">${p.icon||"•"}</span>${esc(p.title)}</a>`);
+  });
+  h+=`<h4>Herramientas</h4>
+  <a href="#/ideas" data-id="ideas"><span class="ico">💡</span>Ideas y benchmark</a>
+  <a href="#/prompts" data-id="prompts"><span class="ico">📚</span>Biblioteca de prompts</a>
+  <a href="#/armador" data-id="armador"><span class="ico">🛠️</span>Armador de prompts</a>
+  <a href="#/temas" data-id="temas"><span class="ico">🏷️</span>Explorar por temas</a>`;
+  $("#side").innerHTML=h;
+}
+
+/* markdown render with extensions */
+function renderMD(md,pageId){
+  // callouts: > [!TIP] ...
+  const html=marked.parse(md,{gfm:true,breaks:false});
+  const box=document.createElement("div");box.innerHTML=html;
+  // headings ids
+  const used={};
+  box.querySelectorAll("h2,h3").forEach(h=>{let id=slug(h.textContent)||"s";if(used[id])id+="-"+(++used[id]);else used[id]=1;h.id=id;h.insertAdjacentHTML("beforeend",`<a class="anchor" href="#/${pageId}/${id}" aria-label="Enlace">#</a>`)});
+  // callouts
+  box.querySelectorAll("blockquote").forEach(bq=>{
+    const first=bq.querySelector("p");if(!first)return;
+    const m=first.innerHTML.match(/^\[!(TIP|WARN|INFO|NOTE)\]\s*/i);if(!m)return;
+    const kind=m[1].toUpperCase(), cls={TIP:"tip",WARN:"warn",INFO:"info",NOTE:"info"}[kind], ic={TIP:"💡",WARN:"⚠️",INFO:"ℹ️",NOTE:"📝"}[kind];
+    first.innerHTML=first.innerHTML.replace(m[0],"");
+    const d=document.createElement("div");d.className="callout "+cls;d.innerHTML=`<div class="ci">${ic}</div><div>${bq.innerHTML}</div>`;bq.replaceWith(d);
+  });
+  // code blocks
+  box.querySelectorAll("pre > code").forEach(code=>{
+    const pre=code.parentElement, lang=(code.className.match(/language-(\S+)/)||[])[1]||"";
+    const raw=code.textContent;
+    code.innerHTML=esc(raw).replace(/\[([^\]\n]{1,80})\]/g,'<span class="ph">[$1]</span>');
+    if(lang==="prompt"){
+      const wrap=document.createElement("div");wrap.className="prompt";
+      wrap.innerHTML=`<header><b>Prompt</b><span class="sp"></span><button class="copy">Copiar</button></header>`;
+      pre.replaceWith(wrap);wrap.appendChild(pre);
+      wrap.querySelector(".copy").onclick=e=>copyText(raw,e.target);
+    }else{
+      const b=document.createElement("button");b.className="copy";b.textContent="Copiar";b.onclick=()=>copyText(raw,b);pre.appendChild(b);
+    }
+  });
+  // tasks persistent
+  box.querySelectorAll("li").forEach((li,i)=>{
+    const cb=li.querySelector(':scope > input[type=checkbox], :scope > p > input[type=checkbox]');if(!cb)return;
+    li.classList.add("task");cb.disabled=false;const key="task:"+pageId+":"+i;
+    cb.checked=store.get(key,cb.checked);cb.onchange=()=>store.set(key,cb.checked);
+  });
+  // wrap tables for horizontal scroll
+  box.querySelectorAll("table").forEach(t=>{const w=document.createElement("div");w.className="tw";t.replaceWith(w);w.appendChild(t)});
+  // external links new tab
+  box.querySelectorAll("a[href^='http']").forEach(a=>{a.target="_blank";a.rel="noopener"});
+  return box;
+}
+
+function pageHeader(p){
+  const tags=(p.tags||[]).map(t=>`<a class="tag" href="#/temas/${encodeURIComponent(t)}">${esc(t)}</a>`).join("");
+  return `<div class="crumbs">${esc(p.section)}</div>`+(tags?`<div class="tags-holder" data-tags>${tags}</div>`:"");
+}
+
+function showPage(id,anchor){
+  const p=PAGES[id];if(!p)return show404();
+  const doc=$("#doc");doc.innerHTML="";
+  const body=renderMD(CONTENT[id]||"",id);
+  const h1=body.querySelector("h1");
+  const head=document.createElement("div");head.innerHTML=pageHeader(p);
+  if(h1){h1.after(...head.querySelectorAll("[data-tags]"));body.prepend(head.querySelector(".crumbs"))}
+  const th=body.querySelector("[data-tags]");if(th)th.className="tags";
+  doc.appendChild(body);
+  // pager
+  const i=ORDER.indexOf(id),prev=PAGES[ORDER[i-1]],next=PAGES[ORDER[i+1]];
+  doc.insertAdjacentHTML("beforeend",`<div class="pager">${prev?`<a href="#/${prev.id}"><small>← Anterior</small>${esc(prev.title)}</a>`:"<span></span>"}${next?`<a class="nx" href="#/${next.id}"><small>Siguiente →</small>${esc(next.title)}</a>`:"<span></span>"}</div>
+  <div class="meta">Actualizado: ${esc(DOCS.updated)} · <a href="https://github.com/rjrm84/claude-vacamuertaen3d/blob/main/content/${p.file}" target="_blank" rel="noopener">Ver o editar en GitHub</a></div>`);
+  buildToc();setActive(id);document.title=p.title+" · Guía Claude";
+  if(anchor){const el=document.getElementById(anchor);if(el){el.scrollIntoView();return}}
+  window.scrollTo(0,0);
+}
+
+function buildToc(){
+  const hs=$$("#doc h2, #doc h3");
+  if(hs.length<2){$("#toc").innerHTML="";return}
+  const id=location.hash.split("/")[1];
+  $("#toc").innerHTML="<h5>En esta página</h5>"+hs.map(h=>`<a class="${h.tagName==="H3"?"h3":""}" href="#/${id}/${h.id}" data-t="${h.id}">${esc(h.textContent.replace(/#$/,""))}</a>`).join("");
+}
+let spyT;window.addEventListener("scroll",()=>{clearTimeout(spyT);spyT=setTimeout(()=>{
+  const hs=$$("#doc h2, #doc h3");let cur=null;for(const h of hs){if(h.getBoundingClientRect().top<120)cur=h.id}
+  $$("#toc a").forEach(a=>a.classList.toggle("on",a.dataset.t===cur));
+},60)},{passive:true});
+
+function setActive(id){
+  $$(".side a").forEach(a=>a.classList.toggle("on",a.dataset.id===id));
+  $$(".toplinks a").forEach(a=>a.classList.toggle("on",a.dataset.top===id));
+  $("#side").classList.remove("open");
+}
+function show404(){$("#doc").innerHTML='<h1>No encontré esa página</h1><p><a href="#/inicio">Volver al inicio</a> o usá el buscador (Ctrl K).</p>';$("#toc").innerHTML=""}
+
+/* search index: one entry per section */
+function buildIndex(){
+  INDEX=[];PROMPTS=[];
+  ORDER.forEach(id=>{
+    const p=PAGES[id], md=CONTENT[id]||"";
+    let cur={page:id,title:p.title,head:"",anchor:"",text:""};const push=()=>{if(cur.text.trim()||cur.head)INDEX.push({...cur,n:norm(cur.title+" "+cur.head+" "+cur.text+" "+(p.tags||[]).join(" "))})};
+    let inCode=false,codeLang="",codeBuf=[],lastHead="";
+    md.split("\n").forEach(line=>{
+      const f=line.match(/^```(\w*)/);
+      if(f){if(!inCode){inCode=true;codeLang=f[1];codeBuf=[]}else{inCode=false;const t=codeBuf.join("\n");cur.text+=" "+t;if(codeLang==="prompt")PROMPTS.push({page:id,pageTitle:p.title,section:lastHead||p.title,anchor:cur.anchor,text:t,tags:p.tags||[],n:norm(t+" "+p.title+" "+lastHead)})}return}
+      if(inCode){codeBuf.push(line);return}
+      const h=line.match(/^(#{2,3})\s+(.*)/);
+      if(h){push();lastHead=h[2].trim();cur={page:id,title:p.title,head:lastHead,anchor:slug(lastHead),text:""};return}
+      if(/^#\s/.test(line))return;
+      cur.text+=" "+line.replace(/[*_`>|#\[\]()-]/g," ");
+    });
+    push();
+  });
+}
+function search(q){
+  const terms=norm(q).split(/\s+/).filter(t=>t.length>1);if(!terms.length)return[];
+  const res=[];
+  INDEX.forEach(e=>{
+    let s=0;for(const t of terms){const i=e.n.indexOf(t);if(i<0)return;s+=1;if(norm(e.head).includes(t))s+=4;if(norm(e.title).includes(t))s+=3}
+    res.push({e,s});
+  });
+  return res.sort((a,b)=>b.s-a.s).slice(0,30);
+}
+function snippet(text,q){
+  const terms=norm(q).split(/\s+/).filter(t=>t.length>1);const n=norm(text);let i=-1;for(const t of terms){i=n.indexOf(t);if(i>=0)break}
+  let s=text.replace(/\s+/g," ").trim();const nn=norm(s);i=Math.max(0,nn.indexOf(terms[0]||"")-60);s=(i>0?"…":"")+s.slice(i,i+170)+"…";
+  let out=esc(s);terms.forEach(t=>{const re=new RegExp("("+t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","gi");out=out.replace(re,"<mark>$1</mark>")});
+  // accents: second pass on accentless
+  return out;
+}
+let sel=0,results=[];
+function openSearch(pre){$("#modal").classList.add("open");const q=$("#q");q.value=pre||"";q.focus();doSearch()}
+function closeSearch(){$("#modal").classList.remove("open")}
+function doSearch(){
+  const q=$("#q").value.trim();sel=0;
+  $("#quick").innerHTML=q?"":(DOCS.quick||[]).map(t=>`<span class="tag" data-q="${esc(t)}">${esc(t)}</span>`).join("");
+  $$("#quick .tag").forEach(t=>t.onclick=()=>{$("#q").value=t.dataset.q;doSearch();$("#q").focus()});
+  if(!q){$("#sres").innerHTML='<div class="sempty">Escribí lo que necesitás o tocá un tema rápido.</div>';results=[];return}
+  results=search(q);
+  if(!results.length){$("#sres").innerHTML=`<div class="sempty">Sin resultados para “${esc(q)}”. Probá con otra palabra o mirá <a href="#/temas" onclick="document.getElementById('modal').classList.remove('open')">Temas</a>.</div>`;return}
+  $("#sres").innerHTML=results.map((r,i)=>`<a href="#/${r.e.page}${r.e.anchor?"/"+r.e.anchor:""}" class="${i===0?"sel":""}"><div class="t">${esc(r.e.head||r.e.title)}<small>${esc(r.e.title)}</small></div><div class="s">${snippet(r.e.text,q)}</div></a>`).join("");
+  $$("#sres a").forEach(a=>a.onclick=closeSearch);
+}
+$("#searchBtn").onclick=()=>openSearch();
+$("#q").addEventListener("input",doSearch);
+$("#modal").addEventListener("click",e=>{if(e.target.id==="modal")closeSearch()});
+document.addEventListener("keydown",e=>{
+  if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"){e.preventDefault();openSearch()}
+  else if(e.key==="/"&&!/input|textarea|select/i.test(document.activeElement.tagName)){e.preventDefault();openSearch()}
+  if(!$("#modal").classList.contains("open"))return;
+  const links=$$("#sres a");
+  if(e.key==="Escape")closeSearch();
+  else if(e.key==="ArrowDown"&&links.length){e.preventDefault();sel=Math.min(sel+1,links.length-1)}
+  else if(e.key==="ArrowUp"&&links.length){e.preventDefault();sel=Math.max(sel-1,0)}
+  else if(e.key==="Enter"&&links[sel]){location.hash=links[sel].getAttribute("href");closeSearch();return}
+  else return;
+  links.forEach((a,i)=>a.classList.toggle("sel",i===sel));links[sel]&&links[sel].scrollIntoView({block:"nearest"});
+});
+
+/* Topics */
+function showTopics(tag){
+  const all={};ORDER.forEach(id=>(PAGES[id].tags||[]).forEach(t=>(all[t]=all[t]||[]).push(id)));
+  const keys=Object.keys(all).sort((a,b)=>all[b].length-all[a].length||a.localeCompare(b));
+  let h=`<div class="crumbs">Herramientas</div><h1>Explorar por temas</h1><p>Tocá un tema para ver todas las páginas que lo tratan.</p><div class="tags">${keys.map(t=>`<a class="tag ${t===tag?"on":""}" href="#/temas/${encodeURIComponent(t)}">${esc(t)} · ${all[t].length}</a>`).join("")}</div>`;
+  const list=tag?(all[tag]||[]):[];
+  if(tag){h+=`<h2 id="t">${esc(tag)}</h2><div class="grid">${list.map(id=>card(PAGES[id])).join("")}</div>`}
+  else{DOCS.sections.forEach(sec=>{h+=`<h2>${esc(sec.title)}</h2><div class="grid">${sec.pages.map(card).join("")}</div>`})}
+  $("#doc").innerHTML=h;$("#toc").innerHTML="";setActive("temas");document.title="Temas · Guía Claude";window.scrollTo(0,0);
+}
+const card=p=>`<a class="card" href="#/${p.id}"><div class="ic">${p.icon||"•"}</div><h3>${esc(p.title)}</h3><p>${esc(p.desc||"")}</p></a>`;
+
+/* Prompt library */
+function showPrompts(){
+  const cats=[...new Set(PROMPTS.map(p=>p.pageTitle))];
+  $("#doc").innerHTML=`<div class="crumbs">Herramientas</div><h1>Biblioteca de prompts</h1>
+  <p>Todos los prompts de la guía en un solo lugar. Filtrá, copiá y completá lo que está entre <span class="ph">[corchetes]</span>.</p>
+  <div class="toolbar"><input id="pf" placeholder="Filtrar: TikTok, ventas, simulador, benchmark…"><select id="pc"><option value="">Todas las áreas</option>${cats.map(c=>`<option>${esc(c)}</option>`).join("")}</select><span class="count" id="pcount"></span></div><div id="plist"></div>`;
+  const f=$("#pf"),c=$("#pc");const draw=()=>{
+    const q=norm(f.value.trim()).split(/\s+/).filter(Boolean);
+    const list=PROMPTS.filter(p=>(!c.value||p.pageTitle===c.value)&&q.every(t=>p.n.includes(t)));
+    $("#pcount").textContent=list.length+" prompts";
+    $("#plist").innerHTML=list.length?list.map((p,i)=>`<div class="prompt"><header><b>${esc(p.pageTitle)}</b><span>${esc(p.section)}</span><span class="sp"></span><a href="#/${p.page}${p.anchor?"/"+p.anchor:""}">ver contexto</a><button class="copy" data-i="${PROMPTS.indexOf(p)}">Copiar</button></header><pre><code>${esc(p.text).replace(/\[([^\]\n]{1,80})\]/g,'<span class="ph">[$1]</span>')}</code></pre></div>`).join(""):'<div class="empty">No hay prompts con ese filtro.</div>';
+    $$("#plist .copy").forEach(b=>b.onclick=()=>copyText(PROMPTS[b.dataset.i].text,b));
+  };
+  f.oninput=draw;c.onchange=draw;draw();$("#toc").innerHTML="";setActive("prompts");document.title="Prompts · Guía Claude";window.scrollTo(0,0);
+}
+
+/* Prompt builder */
+function showBuilder(){
+  const B=DOCS.builder;
+  const opt=a=>a.map(x=>`<option>${esc(x)}</option>`).join("");
+  $("#doc").innerHTML=`<div class="crumbs">Herramientas</div><h1>Armador de prompts</h1>
+  <p>Completá los campos y obtené un prompt profesional listo para pegar dentro del Proyecto vacamuertaen3d.</p>
+  <div class="two">
+    <div class="field"><label>Rol de Claude</label><select id="b_rol">${opt(B.roles)}</select></div>
+    <div class="field"><label>Área del proyecto</label><select id="b_area">${opt(B.areas)}</select></div>
+  </div>
+  <div class="field"><label>Tarea concreta (qué querés)</label><textarea id="b_tarea" placeholder="Ej.: 5 guiones de TikTok sobre la vista explosionada de un BOP"></textarea></div>
+  <div class="two">
+    <div class="field"><label>Skill a usar</label><input id="b_skill" list="skills" placeholder="Ej.: tiktok-script"><datalist id="skills">${opt(B.skills)}</datalist></div>
+    <div class="field"><label>Formato de entrega</label><select id="b_fmt">${opt(B.formatos)}</select></div>
+  </div>
+  <div class="field"><label>Conectores y herramientas</label><div class="checks">${B.conectores.map(x=>`<label><input type="checkbox" value="${esc(x)}">${esc(x)}</label>`).join("")}</div></div>
+  <div class="two">
+    <div class="field"><label>Meta medible</label><input id="b_meta" placeholder="Ej.: 20 pases vendidos"></div>
+    <div class="field"><label>Plazo</label><input id="b_plazo" placeholder="Ej.: enero 2027"></div>
+  </div>
+  <div class="field"><label>Opciones</label><div class="checks">
+    <label><input type="checkbox" id="b_exig">Modo exigente (agentes + revisión crítica)</label>
+    <label><input type="checkbox" id="b_bench">Comparar contra competidores</label>
+    <label><input type="checkbox" id="b_ia">Preparar prompt para Gemini/Grok</label>
+    <label><input type="checkbox" id="b_corto">Respuesta corta (ahorrar uso)</label>
+    <label><input type="checkbox" id="b_ok" checked>Pedir mi OK antes de publicar/enviar</label>
+  </div></div>
+  <div class="prompt"><header><b>Tu prompt</b><span class="sp"></span><button class="copy" id="b_copy">Copiar</button></header><pre><code id="b_out"></code></pre></div>`;
+  const gen=()=>{
+    const v=id=>$("#"+id).value.trim(), ck=id=>$("#"+id).checked;
+    const con=$$(".checks input[type=checkbox][value]").filter(c=>c.checked).map(c=>c.value);
+    let L=[];
+    L.push(`Actuá como ${v("b_rol")} de vacamuertaen3d. Área: ${v("b_area")}.`);
+    L.push(`Tarea: ${v("b_tarea")||"[describí la tarea]"}.`);
+    if(v("b_skill"))L.push(`Usá la skill ${v("b_skill")}.`);
+    if(con.length)L.push(`Usá mis conectores/herramientas: ${con.join(", ")}.`);
+    if(ck("b_bench"))L.push("Compará contra mis 3 a 5 competidores principales y decime dónde los supero y dónde no.");
+    if(ck("b_exig"))L.push("MODO EXIGENTE: lanzá agentes en paralelo para investigar con fuentes, y al final un agente crítico revisa todo y lo rechaza si no es de nivel profesional. Dejá hecho todo lo que puedas hoy.");
+    if(ck("b_ia"))L.push("Además, escribime un prompt listo para pegar en Gemini o Grok para obtener una segunda opinión o datos en tiempo real, y decime qué traer de vuelta.");
+    L.push(`Entregalo como: ${v("b_fmt")}.`);
+    if(v("b_meta")||v("b_plazo"))L.push(`Objetivo: ${v("b_meta")||"[meta]"} para ${v("b_plazo")||"[plazo]"}. Explicá cómo esto ayuda a monetizar.`);
+    if(ck("b_corto"))L.push("Respondé corto: solo lo esencial y el próximo paso.");
+    if(ck("b_ok"))L.push("Antes de publicar, enviar o cobrar algo, pedime confirmación.");
+    L.push("Si te falta un dato importante, preguntame una sola vez y seguí.");
+    $("#b_out").textContent=L.join("\n");
+  };
+  $$("#doc input,#doc select,#doc textarea").forEach(el=>el.addEventListener("input",gen));
+  $("#b_copy").onclick=e=>copyText($("#b_out").textContent,e.target);
+  gen();$("#toc").innerHTML="";setActive("armador");document.title="Armador · Guía Claude";window.scrollTo(0,0);
+}
+
+/* Ideas + benchmark board (saved in this browser) */
+const IDEA_TYPES=["Publicación / video","Tema de la Escuela","Simulador: mejora o función","Producto / monetización","Web / Laburito","Otro"];
+const IDEA_STATES=["Nueva","En proceso","Hecha","Descartada"];
+const PLATFORMS=["Instagram","TikTok","YouTube","Facebook","X","LinkedIn","Web","Otra"];
+function guessPlatform(u){u=u.toLowerCase();if(u.includes("instagram"))return"Instagram";if(u.includes("tiktok"))return"TikTok";if(u.includes("youtu"))return"YouTube";if(u.includes("facebook")||u.includes("fb."))return"Facebook";if(u.includes("x.com")||u.includes("twitter"))return"X";if(u.includes("linkedin"))return"LinkedIn";return u.startsWith("http")?"Web":"Otra"}
+function showIdeas(){
+  let S=store.get("ideasBoard",{ideas:[],links:[]});
+  const save=()=>store.set("ideasBoard",S);
+  const opt=(a,v)=>a.map(x=>`<option ${x===v?"selected":""}>${esc(x)}</option>`).join("");
+  $("#doc").innerHTML=`<div class="crumbs">Herramientas</div><h1>Ideas y benchmark</h1>
+  <p>Tu banco de ideas y de cuentas a analizar. Anotá acá, y cuando quieras trabajarlo, tocá <b>Generar prompt</b> y pegalo en Claude.</p>
+  <div class="callout info"><div class="ci">ℹ️</div><div><p>Se guarda en este navegador. Para pasarlo a otro dispositivo o respaldarlo usá <b>Exportar</b> e <b>Importar</b>, o pedile a Claude que lo guarde en el repo (archivo <code>ideas.md</code>) en la revisión de los domingos.</p></div></div>
+
+  <h2 id="ideas">Banco de ideas</h2>
+  <div class="field"><label>Nueva idea</label><textarea id="i_txt" placeholder="Ej.: Reel: vista explosionada de una bomba de fractura con la voz de Francisco · Ranking semanal en OILK4 · Lección gratis: qué hace un company man"></textarea></div>
+  <div class="two"><div class="field"><label>Tipo</label><select id="i_type">${opt(IDEA_TYPES)}</select></div>
+  <div class="field"><label>Prioridad</label><select id="i_pri"><option>Alta</option><option selected>Media</option><option>Baja</option></select></div></div>
+  <button class="cta" id="i_add">+ Agregar idea</button>
+  <div class="toolbar"><input id="i_f" placeholder="Filtrar ideas…"><select id="i_ft"><option value="">Todos los tipos</option>${opt(IDEA_TYPES)}</select><select id="i_fs"><option value="">Todos los estados</option>${opt(IDEA_STATES)}</select><span class="count" id="i_count"></span></div>
+  <div id="i_list"></div>
+  <div class="toolbar"><button class="cta alt" id="i_prompt">Generar prompt con las ideas filtradas</button></div>
+
+  <h2 id="benchmark">Cuentas y videos para benchmark</h2>
+  <p>Pegá links de perfiles o videos de otras cuentas (uno por línea). Claude los analiza con vidIQ y te dice qué hacen mejor y cómo superarlos.</p>
+  <div class="field"><label>Links</label><textarea id="l_txt" placeholder="https://www.tiktok.com/@cuenta/video/123…&#10;https://www.instagram.com/cuenta/&#10;https://www.youtube.com/@canal"></textarea></div>
+  <div class="field"><label>Nota (qué te llamó la atención)</label><input id="l_note" placeholder="Ej.: muchas vistas con animación 2D simple"></div>
+  <button class="cta" id="l_add">+ Agregar links</button>
+  <div class="toolbar"><input id="l_f" placeholder="Filtrar links…"><select id="l_fp"><option value="">Todas las plataformas</option>${opt(PLATFORMS)}</select><span class="count" id="l_count"></span></div>
+  <div id="l_list"></div>
+  <div class="toolbar"><button class="cta alt" id="l_prompt">Generar prompt de benchmark</button></div>
+
+  <h2 id="respaldo">Respaldo</h2>
+  <div class="toolbar"><button class="cta alt" id="x_exp">Exportar (.json)</button><button class="cta alt" id="x_md">Descargar como texto (.md)</button><label class="cta alt" style="cursor:pointer">Importar<input type="file" id="x_imp" accept=".json" hidden></label></div>
+  <div class="prompt" id="g_box" style="display:none"><header><b>Prompt generado</b><span class="sp"></span><button class="copy" id="g_copy">Copiar</button></header><pre><code id="g_out"></code></pre></div>`;
+
+  const showPrompt=t=>{$("#g_box").style.display="";$("#g_out").textContent=t;$("#g_box").scrollIntoView({behavior:"smooth",block:"center"})};
+  $("#g_copy").onclick=e=>copyText($("#g_out").textContent,e.target);
+
+  const filteredIdeas=()=>{const q=norm($("#i_f").value),t=$("#i_ft").value,s=$("#i_fs").value;return S.ideas.filter(i=>(!t||i.type===t)&&(!s||i.state===s)&&(!q||norm(i.text).includes(q)))};
+  const drawIdeas=()=>{
+    const L=filteredIdeas();$("#i_count").textContent=L.length+" de "+S.ideas.length;
+    $("#i_list").innerHTML=L.length?`<div class="tw"><table><thead><tr><th>Idea</th><th>Tipo</th><th>Prioridad</th><th>Estado</th><th></th></tr></thead><tbody>${L.map(i=>`<tr><td>${esc(i.text)}<br><small style="color:var(--faint)">${esc(i.date)}</small></td><td>${esc(i.type)}</td><td>${esc(i.pri)}</td><td><select data-st="${i.id}">${opt(IDEA_STATES,i.state)}</select></td><td><button class="copy" style="position:static" data-del="${i.id}">Borrar</button></td></tr>`).join("")}</tbody></table></div>`:'<div class="empty">Todavía no hay ideas con ese filtro.</div>';
+    $$("[data-st]").forEach(s=>s.onchange=()=>{S.ideas.find(i=>i.id==s.dataset.st).state=s.value;save()});
+    $$("[data-del]").forEach(b=>b.onclick=()=>{if(confirm("¿Borrar esta idea?")){S.ideas=S.ideas.filter(i=>i.id!=b.dataset.del);save();drawIdeas()}});
+  };
+  $("#i_add").onclick=()=>{const t=$("#i_txt").value.trim();if(!t)return toast("Escribí la idea primero");
+    t.split(/\n+/).filter(Boolean).forEach(x=>S.ideas.unshift({id:Date.now()+Math.random(),text:x.trim(),type:$("#i_type").value,pri:$("#i_pri").value,state:"Nueva",date:new Date().toLocaleDateString("es-AR")}));
+    $("#i_txt").value="";save();drawIdeas();toast("Idea guardada")};
+  ["i_f","i_ft","i_fs"].forEach(id=>$("#"+id).addEventListener("input",drawIdeas));
+  $("#i_prompt").onclick=()=>{const L=filteredIdeas().filter(i=>i.state!=="Descartada");if(!L.length)return toast("No hay ideas para enviar");
+    showPrompt(`Actuá como director de contenido y producto de vacamuertaen3d. Este es mi banco de ideas:\n\n${L.map((i,n)=>`${n+1}. [${i.type} · prioridad ${i.pri} · ${i.state}] ${i.text}`).join("\n")}\n\nPara cada idea: puntuala de 1 a 10 por potencial de alcance y de venta, decime con qué skill y formato ejecutarla (guion, carrusel, lección, mejora del simulador) y qué CTA lleva a la Escuela o a PetroK4/OILK4. Ordená de mayor a menor impacto, ejecutá ya las 3 mejores (guiones, borradores o rama en GitHub) y armá el calendario de publicación. Seguí la línea de mis contenidos anteriores. Pedime OK antes de publicar.`)};
+
+  const filteredLinks=()=>{const q=norm($("#l_f").value),p=$("#l_fp").value;return S.links.filter(l=>(!p||l.platform===p)&&(!q||norm(l.url+" "+l.note).includes(q)))};
+  const drawLinks=()=>{
+    const L=filteredLinks();$("#l_count").textContent=L.length+" de "+S.links.length;
+    $("#l_list").innerHTML=L.length?`<div class="tw"><table><thead><tr><th>Link</th><th>Plataforma</th><th>Nota</th><th></th></tr></thead><tbody>${L.map(l=>`<tr><td><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.url.replace(/^https?:\/\/(www\.)?/,"").slice(0,60))}</a><br><small style="color:var(--faint)">${esc(l.date)}</small></td><td>${esc(l.platform)}</td><td>${esc(l.note||"")}</td><td><button class="copy" style="position:static" data-ldel="${l.id}">Borrar</button></td></tr>`).join("")}</tbody></table></div>`:'<div class="empty">Pegá links de cuentas o videos para analizar.</div>';
+    $$("[data-ldel]").forEach(b=>b.onclick=()=>{S.links=S.links.filter(l=>l.id!=b.dataset.ldel);save();drawLinks()});
+  };
+  $("#l_add").onclick=()=>{const urls=$("#l_txt").value.split(/\s+/).map(s=>s.trim()).filter(s=>/^https?:\/\//i.test(s));if(!urls.length)return toast("Pegá al menos un link que empiece con http");
+    urls.forEach(u=>S.links.unshift({id:Date.now()+Math.random(),url:u,platform:guessPlatform(u),note:$("#l_note").value.trim(),date:new Date().toLocaleDateString("es-AR")}));
+    $("#l_txt").value="";$("#l_note").value="";save();drawLinks();toast(urls.length+" link(s) guardado(s)")};
+  ["l_f","l_fp"].forEach(id=>$("#"+id).addEventListener("input",drawLinks));
+  $("#l_prompt").onclick=()=>{const L=filteredLinks();if(!L.length)return toast("No hay links para analizar");
+    showPrompt(`MODO EXIGENTE · Benchmark de vacamuertaen3d. Usá la skill competitor-analysis y viral-reverse-engineering, y vidIQ para traer datos (vistas, frecuencia, engagement, transcripciones cuando se pueda). Si hay varios, usá agentes en paralelo.\n\nCuentas y videos a analizar:\n${L.map((l,n)=>`${n+1}. ${l.url} (${l.platform})${l.note?" · mi nota: "+l.note:""}`).join("\n")}\n\nEntregame:\n1. Tabla comparativa contra mis cuentas (seguidores, frecuencia, formatos, hooks, duración, CTA, qué venden).\n2. Los 5 patrones que explican sus mejores videos.\n3. Qué hacen mejor que yo y qué hago mejor yo.\n4. 10 ideas de videos para superarlos, con hook y guion corto, en la línea de mis contenidos y sin nombrar operadoras.\n5. Una mejora concreta para mis simuladores o la Escuela inspirada en lo que vende la competencia.\nSi no podés abrir un link, decímelo y seguí con el resto.`)};
+
+  $("#x_exp").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(S,null,2)],{type:"application/json"}));a.download="ideas-vacamuertaen3d.json";a.click()};
+  $("#x_md").onclick=()=>{const md=`# Ideas y benchmark · vacamuertaen3d\n\n## Ideas\n${S.ideas.map(i=>`- [${i.state}] (${i.type} · ${i.pri}) ${i.text} — ${i.date}`).join("\n")}\n\n## Links para benchmark\n${S.links.map(l=>`- ${l.url} (${l.platform})${l.note?" — "+l.note:""}`).join("\n")}\n`;
+    const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([md],{type:"text/markdown"}));a.download="ideas.md";a.click()};
+  $("#x_imp").onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{try{const d=JSON.parse(t);if(!Array.isArray(d.ideas)||!Array.isArray(d.links))throw 0;S=d;save();drawIdeas();drawLinks();toast("Importado")}catch(err){toast("Ese archivo no es un respaldo válido")}})};
+
+  drawIdeas();drawLinks();$("#toc").innerHTML="";setActive("ideas");document.title="Ideas · Guía Claude";window.scrollTo(0,0);
+}
+
+/* Router */
+function route(){
+  if(!DOCS)return;
+  const parts=location.hash.replace(/^#\/?/,"").split("/").map(decodeURIComponent);
+  const id=parts[0]||"inicio";
+  if(id==="ideas")return showIdeas();
+  if(id==="prompts")return showPrompts();
+  if(id==="armador")return showBuilder();
+  if(id==="temas")return showTopics(parts[1]);
+  showPage(id,parts[1]);
+}
+window.addEventListener("hashchange",route);
+boot();
+})();
+</script>
+</body>
+</html>

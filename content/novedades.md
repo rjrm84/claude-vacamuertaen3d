@@ -1,0 +1,26 @@
+# Novedades y revisiones
+
+Registro de cambios de esta guía. Claude la revisa todos los domingos y anota acá qué cambió.
+
+## Cómo se revisa
+
+Cada domingo Claude:
+
+1. Chequea que skills, conectores, modelos y funciones de Claude sigan vigentes y suma lo nuevo.
+2. Revisa los resultados de la semana (métricas, lo que funcionó) y ajusta los prompts.
+3. Incorpora ideas guardadas en `ideas.md`, si existe.
+4. Corrige datos viejos de la marca (precios, productos, metas).
+5. Publica los cambios y los anota acá.
+
+```prompt
+Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, pero ahora: [qué querés que cambie o sume].
+```
+
+## Historial
+
+### 6 de diciembre de 2026: lanzamiento
+
+- Primera versión de la guía publicada en GitHub Pages.
+- 23 páginas: empezar, Claude a fondo, tu proyecto y referencia.
+- Buscador (Ctrl K), temas, biblioteca de prompts, armador de prompts y banco de ideas y benchmark.
+- Revisión automática programada para todos los domingos.

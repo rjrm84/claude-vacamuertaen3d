@@ -1,0 +1,56 @@
+{
+  "updated": "6 de diciembre de 2026",
+  "quick": ["memoria", "skills", "TikTok", "monetizar", "benchmark", "ahorrar uso", "Gemini", "GitHub", "simuladores", "tareas programadas", "Proyecto", "conectores"],
+  "sections": [
+    {
+      "title": "Empezar",
+      "pages": [
+        {"id": "inicio", "file": "inicio.md", "title": "Inicio", "icon": "🏠", "desc": "Qué es esta guía y cómo usarla en 10 minutos.", "tags": ["empezar"]},
+        {"id": "proyecto", "file": "proyecto.md", "title": "El Proyecto vacamuertaen3d", "icon": "📁", "desc": "Que Claude siempre sepa de qué le hablás.", "tags": ["empezar", "contexto", "proyecto"]},
+        {"id": "prompts-base", "file": "prompts-base.md", "title": "Cómo escribir prompts", "icon": "✍️", "desc": "La fórmula, técnicas avanzadas y errores comunes.", "tags": ["prompts", "empezar"]},
+        {"id": "inicio-rapido", "file": "inicio-rapido.md", "title": "Checklist de puesta en marcha", "icon": "✅", "desc": "Todo lo que hay que configurar, tildable.", "tags": ["empezar", "configuración"]}
+      ]
+    },
+    {
+      "title": "Claude a fondo",
+      "pages": [
+        {"id": "claude-mapa", "file": "claude-mapa.md", "title": "Mapa de Claude", "icon": "🧭", "desc": "Apps, modelos, funciones y dónde se usa cada una.", "tags": ["claude", "modelos", "funciones"]},
+        {"id": "skills", "file": "skills.md", "title": "Skills", "icon": "🧩", "desc": "Ver, invocar, combinar y crear skills. Catálogo completo.", "tags": ["skills", "claude"]},
+        {"id": "conectores", "file": "conectores.md", "title": "Conectores y apps", "icon": "🔌", "desc": "vidIQ, Canva, Gmail, Drive, Calendar, Cloudflare, GitHub, navegador.", "tags": ["conectores", "claude", "automatización"]},
+        {"id": "artefactos", "file": "artefactos.md", "title": "Docs, planillas, slides y diseños", "icon": "🗂️", "desc": "Qué entregable pedir para cada cosa.", "tags": ["entregables", "claude"]},
+        {"id": "memoria", "file": "memoria.md", "title": "Memoria", "icon": "🧠", "desc": "Ver, guardar, corregir, olvidar y apagar.", "tags": ["memoria", "claude", "contexto"]},
+        {"id": "agentes", "file": "agentes.md", "title": "Agentes y automatización", "icon": "🤖", "desc": "Agentes en paralelo, tareas programadas, Claude Code.", "tags": ["automatización", "agentes", "claude"]},
+        {"id": "ahorro", "file": "ahorro.md", "title": "Ahorrar uso y ordenar pestañas", "icon": "⚡", "desc": "Rendir más con menos uso y menos ventanas.", "tags": ["ahorro", "productividad"]},
+        {"id": "seguridad", "file": "seguridad.md", "title": "Límites, seguridad y verificación", "icon": "🛡️", "desc": "Qué no hace Claude, qué confirmar y cómo verificar.", "tags": ["seguridad", "claude"]}
+      ]
+    },
+    {
+      "title": "Tu proyecto",
+      "pages": [
+        {"id": "web-simuladores", "file": "web-simuladores.md", "title": "Web y simuladores", "icon": "🛢️", "desc": "PetroK4, OILK4, el 3.º simulador, Laburito, SEO.", "tags": ["simuladores", "web", "producto"]},
+        {"id": "escuela", "file": "escuela.md", "title": "Escuela, Biblioteca y datos", "icon": "🎓", "desc": "Cursos, lecciones, libro y tableros de datos.", "tags": ["escuela", "contenido", "datos"]},
+        {"id": "redes", "file": "redes.md", "title": "Redes sociales", "icon": "📱", "desc": "Instagram, TikTok, YouTube, Facebook, WhatsApp, LinkedIn, X.", "tags": ["redes", "TikTok", "Instagram", "YouTube", "contenido"]},
+        {"id": "benchmark", "file": "benchmark.md", "title": "Benchmark y competencia", "icon": "🏁", "desc": "Cómo medir y superar a los competidores.", "tags": ["benchmark", "competencia", "redes"]},
+        {"id": "monetizacion", "file": "monetizacion.md", "title": "Monetización e ingreso pasivo", "icon": "💰", "desc": "Embudo, fuentes de ingreso, precios y ventas.", "tags": ["monetizar", "ventas", "negocio"]},
+        {"id": "modo-exigente", "file": "modo-exigente.md", "title": "Modo exigente", "icon": "🔥", "desc": "Prompts de alto rendimiento sin mirar el costo.", "tags": ["prompts", "agentes", "estrategia"]},
+        {"id": "rutina", "file": "rutina.md", "title": "Rutina semanal", "icon": "🗓️", "desc": "Qué hacer cada día y qué queda automático.", "tags": ["productividad", "automatización"]},
+        {"id": "github", "file": "github.md", "title": "GitHub y repos", "icon": "🐙", "desc": "Trabajar el código con ramas, PR y CLAUDE.md.", "tags": ["GitHub", "web", "código"]},
+        {"id": "otras-ias", "file": "otras-ias.md", "title": "Claude + Gemini + Grok", "icon": "🤝", "desc": "Cómo repartir tareas entre IAs y pasar contexto.", "tags": ["Gemini", "Grok", "otras IA"]}
+      ]
+    },
+    {
+      "title": "Referencia",
+      "pages": [
+        {"id": "glosario", "file": "glosario.md", "title": "Glosario y preguntas frecuentes", "icon": "📖", "desc": "Palabras clave y respuestas rápidas.", "tags": ["referencia"]},
+        {"id": "novedades", "file": "novedades.md", "title": "Novedades y revisiones", "icon": "🆕", "desc": "Qué cambió en cada revisión de los domingos.", "tags": ["referencia", "actualizaciones"]}
+      ]
+    }
+  ],
+  "builder": {
+    "roles": ["growth manager", "director de contenido", "guionista de videos cortos", "product manager", "ingeniero de software", "diseñador UX/UI", "analista de datos", "consultor de negocios", "vendedor B2B", "profesor de la Escuela", "investigador de mercado", "editor del libro"],
+    "areas": ["Redes sociales", "PetroK4", "OILK4", "Tercer simulador", "Web vacamuertaen3d.com", "Escuela", "Biblioteca", "Sección datos", "Laburito", "Libro", "Plan Institucional", "Monetización general", "Benchmark"],
+    "formatos": ["doc editable", "planilla", "presentación (slides)", "diseño / mockup", "guiones listos para grabar", "video con vidIQ", "carrusel en Canva", "rama y PR en GitHub", "borradores en Gmail", "lista corta en el chat", "tablero de datos"],
+    "skills": ["tiktok-script", "reels-script", "youtube-shorts", "hook-writer", "viral-reverse-engineering", "batch-content-plan", "content-calendar", "content-pillars", "carousel-writer", "caption-writer", "competitor-analysis", "content-audit", "analytics-and-reporting", "tiktok-growth", "instagram-growth", "facebook-strategy", "social-seo", "creator-monetization", "lead-magnets-and-funnels", "email-and-newsletter", "link-in-bio-and-traffic", "social-selling-and-dm", "campaign-and-launch-planning", "educational-content-and-how-to", "data-and-original-research", "ai-search-optimization", "seo-ai-visibility", "product-management:write-spec", "frontend-design", "engineering:code-review", "deep-research", "proposal-builder", "lead-finder", "outreach-composer"],
+    "conectores": ["vidIQ", "Canva", "GitHub", "Cloudflare", "Gmail (borradores)", "Google Drive", "Google Calendar", "Google Sheets", "Navegador integrado", "Búsqueda web", "Agentes en paralelo"]
+  }
+}
