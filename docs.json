@@ -27,7 +27,7 @@
     {
       "title": "Tu proyecto",
       "pages": [
-        {"id": "web-simuladores", "file": "web-simuladores.md", "title": "Web y simuladores", "icon": "🛢️", "desc": "PetroK4, OILK4, el 3.º simulador, Laburito, SEO.", "tags": ["simuladores", "web", "producto"]},
+        {"id": "web-simuladores", "file": "web-simuladores.md", "title": "Web y simuladores", "icon": "🛢️", "desc": "PetroK4, OILK4, MAQUIN4, Laburito, SEO.", "tags": ["simuladores", "web", "producto"]},
         {"id": "escuela", "file": "escuela.md", "title": "Escuela, Biblioteca y datos", "icon": "🎓", "desc": "Cursos, lecciones, libro y tableros de datos.", "tags": ["escuela", "contenido", "datos"]},
         {"id": "redes", "file": "redes.md", "title": "Redes sociales", "icon": "📱", "desc": "Instagram, TikTok, YouTube, Facebook, WhatsApp, LinkedIn, X.", "tags": ["redes", "TikTok", "Instagram", "YouTube", "contenido"]},
         {"id": "benchmark", "file": "benchmark.md", "title": "Benchmark y competencia", "icon": "🏁", "desc": "Cómo medir y superar a los competidores.", "tags": ["benchmark", "competencia", "redes"]},
@@ -48,7 +48,7 @@
   ],
   "builder": {
     "roles": ["growth manager", "director de contenido", "guionista de videos cortos", "product manager", "ingeniero de software", "diseñador UX/UI", "analista de datos", "consultor de negocios", "vendedor B2B", "profesor de la Escuela", "investigador de mercado", "editor del libro"],
-    "areas": ["Redes sociales", "PetroK4", "OILK4", "Tercer simulador", "Web vacamuertaen3d.com", "Escuela", "Biblioteca", "Sección datos", "Laburito", "Libro", "Plan Institucional", "Monetización general", "Benchmark"],
+    "areas": ["Redes sociales", "PetroK4", "OILK4", "MAQUIN4", "Web vacamuertaen3d.com", "Escuela", "Biblioteca", "Sección datos", "Laburito", "Libro", "Plan Institucional", "Monetización general", "Benchmark"],
     "formatos": ["doc editable", "planilla", "presentación (slides)", "diseño / mockup", "guiones listos para grabar", "video con vidIQ", "carrusel en Canva", "rama y PR en GitHub", "borradores en Gmail", "lista corta en el chat", "tablero de datos"],
     "skills": ["tiktok-script", "reels-script", "youtube-shorts", "hook-writer", "viral-reverse-engineering", "batch-content-plan", "content-calendar", "content-pillars", "carousel-writer", "caption-writer", "competitor-analysis", "content-audit", "analytics-and-reporting", "tiktok-growth", "instagram-growth", "facebook-strategy", "social-seo", "creator-monetization", "lead-magnets-and-funnels", "email-and-newsletter", "link-in-bio-and-traffic", "social-selling-and-dm", "campaign-and-launch-planning", "educational-content-and-how-to", "data-and-original-research", "ai-search-optimization", "seo-ai-visibility", "product-management:write-spec", "frontend-design", "engineering:code-review", "deep-research", "proposal-builder", "lead-finder", "outreach-composer"],
     "conectores": ["vidIQ", "Canva", "GitHub", "Cloudflare", "Gmail (borradores)", "Google Drive", "Google Calendar", "Google Sheets", "Navegador integrado", "Búsqueda web", "Agentes en paralelo"]

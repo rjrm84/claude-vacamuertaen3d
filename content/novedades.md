@@ -18,6 +18,10 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ## Historial
 
+### 6 de diciembre de 2026: tercer simulador
+
+- El tercer simulador se llama MAQUIN4: actualizado en instrucciones del Proyecto, contexto para otras IA, armador y prompts.
+
 ### 6 de diciembre de 2026: lanzamiento
 
 - Primera versión de la guía publicada en GitHub Pages.

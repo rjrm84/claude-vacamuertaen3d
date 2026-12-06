@@ -29,7 +29,7 @@ No me des ideas: dejá hecho. De la lista de mejoras de esta semana, ejecutá to
 ## Lanzamiento completo
 
 ```prompt
-MODO EXIGENTE: lanzamiento de [producto, por ejemplo el 3.º simulador] en 30 días. Usá campaign-and-launch-planning. Entregá: posicionamiento, precio, página de venta, 20 piezas de contenido con guion, secuencia de correos, plan de colaboraciones, cronograma día por día y métricas. Dejá listo todo lo que se pueda producir hoy.
+MODO EXIGENTE: lanzamiento de [producto, por ejemplo MAQUIN4] en 30 días. Usá campaign-and-launch-planning. Entregá: posicionamiento, precio, página de venta, 20 piezas de contenido con guion, secuencia de correos, plan de colaboraciones, cronograma día por día y métricas. Dejá listo todo lo que se pueda producir hoy.
 ```
 
 ## Ser el número 1

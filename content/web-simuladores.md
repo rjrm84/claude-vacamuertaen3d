@@ -1,6 +1,6 @@
 # Web y simuladores
 
-vacamuertaen3d.com es la caja registradora: los simuladores PetroK4, OILK4 y el tercero, la Escuela, la Biblioteca, la sección datos y Laburito. La ventaja de la marca es la **física real**: lo que pasa depende de lo que hace el jugador. Cada mejora tiene que subir uso o ventas.
+vacamuertaen3d.com es la caja registradora: los simuladores PetroK4, OILK4 y MAQUIN4, la Escuela, la Biblioteca, la sección datos y Laburito. La ventaja de la marca es la **física real**: lo que pasa depende de lo que hace el jugador. Cada mejora tiene que subir uso o ventas.
 
 ## Cómo pedir mejoras
 
@@ -11,7 +11,7 @@ vacamuertaen3d.com es la caja registradora: los simuladores PetroK4, OILK4 y el 
 5. **Revisión** y tu OK antes de publicar.
 
 ```prompt
-Actuá como product manager e ingeniero de vacamuertaen3d. Cloná el repo de la web, auditá [PetroK4 / OILK4 / el 3.º simulador] y dame las 10 mejoras que más suben la conversión a pase pago, ordenadas por impacto/esfuerzo. Implementá las 3 primeras en una rama nueva y abrime un PR. No publiques a producción sin mi OK.
+Actuá como product manager e ingeniero de vacamuertaen3d. Cloná el repo de la web, auditá [PetroK4 / OILK4 / MAQUIN4] y dame las 10 mejoras que más suben la conversión a pase pago, ordenadas por impacto/esfuerzo. Implementá las 3 primeras en una rama nueva y abrime un PR. No publiques a producción sin mi OK.
 ```
 
 ```prompt

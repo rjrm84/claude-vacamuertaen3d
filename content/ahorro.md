@@ -47,7 +47,7 @@ La idea: una sola pestaña de Claude con el Proyecto abierto, y Claude va a las 
 ### Organización recomendada
 
 - **Proyecto vacamuertaen3d** con 5 chats fijados: Redes, Simuladores, Escuela, Ventas, Benchmark.
-- **Un chat nuevo por campaña** grande ("Lanzamiento 3.º simulador").
+- **Un chat nuevo por campaña** grande ("Lanzamiento MAQUIN4").
 - **Docs y planillas de Claude** como entregables: viven en Claude, sin archivos sueltos.
 - **Esta guía** en favoritos como tablero central.
 - **Tareas programadas** para lo repetitivo: te llega el resultado sin abrir nada.

@@ -8,7 +8,7 @@ Claude guarda entre chats lo importante sobre vos y tu marca: quién sos, tus pr
 | --- | --- |
 | Ver qué sabe | "¿Qué recordás de mí y de vacamuertaen3d?" |
 | Guardar algo | "Recordá que el pase Pro de OILK4 ahora cuesta USD [precio]" |
-| Corregir | "Corregí en memoria: el tercer simulador se llama [nombre]" |
+| Corregir | "Corregí en memoria: el precio del pase de MAQUIN4 es USD [precio]" |
 | Borrar un dato | "Olvidá lo de [tema]" |
 | Borrar un tema entero | "Borrá de tu memoria todo lo de [tema]" |
 | Que no lo saque | "No menciones [tema] salvo que yo lo traiga" |

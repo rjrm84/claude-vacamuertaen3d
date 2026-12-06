@@ -7,7 +7,6 @@ Tildá cada paso a medida que lo hacés. Las tildes quedan guardadas en este nav
 - [ ] Crear el Proyecto **vacamuertaen3d** y pegar las [instrucciones](#/proyecto)
 - [ ] Subir al Proyecto: precios, textos de la web, guía de marca, mejores guiones
 - [ ] Preguntar "¿Qué recordás de mí y de vacamuertaen3d?" y corregir lo que esté viejo
-- [ ] Completar el nombre del 3.º simulador en las instrucciones
 - [ ] Escribir `/` en el chat y mirar la lista de skills disponibles
 - [ ] Guardar esta guía en favoritos
 

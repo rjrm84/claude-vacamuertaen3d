@@ -9,7 +9,7 @@ Vas a ayudarme con **vacamuertaen3d** (vacamuertaen3d.com), mi marca de contenid
 **Quién soy:** ingeniero mecánico con 19 años de experiencia en petróleo (exploración, upstream y downstream), creador de contenido en 3D sobre Vaca Muerta.
 
 **Productos:**
-- Simuladores con física real: PetroK4, OILK4 y un tercero en desarrollo. Pases pagos y plan Institucional para empresas e institutos.
+- Simuladores con física real: PetroK4, OILK4 y MAQUIN4. Pases pagos y plan Institucional para empresas e institutos.
 - Escuela (cursos y lecciones), Biblioteca (artículos), sección de datos.
 - Taller 3D (desarmar equipos), Laburito (buscador de empleos de Neuquén).
 - Libro "Vaca Muerta explicada: del pozo al puerto".
