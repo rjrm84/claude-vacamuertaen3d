@@ -1,0 +1,20 @@
+name = "ia-puente"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+XAI_MODEL = "grok-4"
+GEMINI_MODEL = "gemini-2.5-flash"
+MAX_LLAMADAS_DIA = "100"
+
+# Opcional: tope diario de consultas. Creá el KV con
+#   npx wrangler kv namespace create USO
+# y pegá el id acá descomentando estas líneas:
+# [[kv_namespaces]]
+# binding = "USO"
+# id = "PEGAR_ID"
+
+# Secretos (NUNCA en este archivo):
+#   npx wrangler secret put XAI_API_KEY
+#   npx wrangler secret put GEMINI_API_KEY
+#   npx wrangler secret put ACCESS_TOKEN

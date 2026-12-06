@@ -1,7 +1,8 @@
 {
-  "updated": "6 de diciembre de 2026 (revisión de los domingos)",
+  "updated": "6 de diciembre de 2026 (con MAQUIN4 y conector ia-puente)",
   "quick": [
     "auditoría",
+    "MAQUIN4",
     "ECC",
     "Grok",
     "Gemini",
@@ -224,6 +225,18 @@
             "simuladores",
             "web",
             "producto"
+          ]
+        },
+        {
+          "id": "maquin4",
+          "file": "maquin4.md",
+          "title": "MAQUIN4 a fondo",
+          "icon": "⚙️",
+          "desc": "Revisión completa: contenido, cobro, PWA, rendimiento y mejoras.",
+          "tags": [
+            "MAQUIN4",
+            "simuladores",
+            "auditoría"
           ]
         },
         {

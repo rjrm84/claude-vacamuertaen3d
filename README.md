@@ -20,6 +20,7 @@ Documentación completa para usar Claude en vacamuertaen3d: prompts listos, skil
 | `content/*.md` | Una página por archivo |
 | `CONTEXTO.md` | Contexto de la marca para otras IA |
 | `CLAUDE.md` | Reglas para Claude al trabajar en este repo |
+| `ia-puente/` | Conector MCP propio para usar Grok y Gemini desde Claude (ver su README) |
 
 ## Actualización
 

@@ -9,7 +9,7 @@ Diagnóstico de todo el ecosistema vacamuertaen3d a partir de los repos de GitHu
 | **Web vacamuertaen3d.com** | Madura | SEO muy trabajado (datos estructurados, sitemap), notas, Escuela, Biblioteca, herramientas | Analítica y embudo de email |
 | **PETROK4** | Madura | Motor de simulación grande, cientos de pruebas automáticas, Aula docente con certificados y exportación para Moodle | Plan anual, upsell del pase, app Android |
 | **OILK4** | Madura | Salas en vivo, ranking, planes institucionales | Que se pueda instalar como app (PWA) |
-| **MAQUIN4** | En crecimiento | Cobro integrado | PWA y cobro más robusto |
+| **MAQUIN4** | En crecimiento | Contenido experto, 5 modos, cobro integrado | Corregir 3 datos técnicos, PWA, cobro más robusto. Ver [MAQUIN4 a fondo](#/maquin4) |
 | **Laburito** | Automatizado | Se actualiza solo cada semana | Alertas por mail y un informe mensual de empleo |
 | **Panel de datos** | Online | Datos propios | Sumarlo al sitemap y aligerarlo |
 | **Sinestesia** (otro proyecto) | Muy madura | Motor de video vertical, retos por enlace, CI ejemplar | Reutilizar su motor de video y sus retos en los simuladores |

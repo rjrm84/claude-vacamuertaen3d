@@ -1,0 +1,12 @@
+{
+  "name": "ia-puente",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Servidor MCP en Cloudflare Workers para que Claude consulte a Grok y Gemini",
+  "scripts": {
+    "test": "node --test test/worker.test.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  }
+}

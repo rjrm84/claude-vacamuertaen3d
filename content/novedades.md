@@ -18,6 +18,12 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ## Historial
 
+### 6 de diciembre de 2026 (noche): MAQUIN4 y conector propio
+
+- Página nueva **MAQUIN4 a fondo**: tres datos técnicos para corregir, sesgo del quiz, cobro, PWA, rendimiento, accesibilidad y SEO, con sus prompts.
+- **Grok y Gemini:** probado que Claude los usa con tus cuentas desde el navegador integrado.
+- **Conector propio `ia-puente`:** servidor MCP para Cloudflare con `preguntar_grok`, `preguntar_gemini` y `segunda_opinion`, con 7 pruebas. Falta cargar las claves y publicarlo (ver su README).
+
 ### 6 de diciembre de 2026: revisión de los domingos
 
 **Vigencia (verificado en la documentación oficial de Anthropic):**

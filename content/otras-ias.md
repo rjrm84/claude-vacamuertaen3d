@@ -1,6 +1,11 @@
 # Claude + Gemini + Grok
 
-**Respuesta corta:** hoy Claude no tiene un conector oficial para hablar con Grok ni con Gemini, y en tu cuenta no hay ninguno instalado. Igual se puede, de tres formas. La tercera es la que convierte a Gemini y Grok en "herramientas" que Claude llama solo.
+**Respuesta corta:** no hay un conector oficial de Claude para Grok ni para Gemini, pero ya funciona de dos formas y la tercera está construida, lista para instalar.
+
+| Forma | Estado (6 de diciembre de 2026) |
+| --- | --- |
+| Navegador integrado con tus cuentas | **Probado y funcionando:** Claude abrió grok.com (cuenta Tigbuh) y gemini.google.com (Gemini Pro), les preguntó por Vaca Muerta y leyó las respuestas |
+| Conector propio `ia-puente` | **Código listo y probado** en la carpeta [`ia-puente`](https://github.com/rjrm84/claude-vacamuertaen3d/tree/main/ia-puente) de este repo. Falta cargar tus claves de API y publicarlo (10 minutos) |
 
 | Forma | Cómo funciona | Esfuerzo | Calidad |
 | --- | --- | --- | --- |
@@ -53,16 +58,22 @@ Abrí gemini.google.com y pedile que analice este video de YouTube: [link]. Trae
 
 Un servidor MCP es un "enchufe" que le da a Claude herramientas nuevas. Con tus claves de API (xAI para Grok y Google AI Studio para Gemini) se arma uno chico en Cloudflare Workers. Después lo agregás en claude.ai como **conector personalizado** y aparece como cualquier otro conector. También sirve en Claude Code (`claude mcp add`) y en Grok, que acepta conectores MCP propios.
 
-Lo que hace falta:
+> [!INFO]
+> Tu suscripción de Gemini Pro y tu cuenta de Grok sirven en el navegador, pero no incluyen acceso por API. Para el conector hacen falta claves: la de Gemini es gratis en Google AI Studio (con tus límites) y la de Grok se paga por uso en console.x.ai.
 
-- [ ] Clave de API de xAI (console.x.ai) y de Google AI Studio (Gemini)
-- [ ] Repo nuevo, por ejemplo `ia-puente`
-- [ ] Publicarlo en tu Cloudflare con las claves como secretos (nunca en el código)
-- [ ] Protegerlo con una clave propia para que nadie más lo use
-- [ ] Agregarlo en claude.ai como conector personalizado
+Ya está construido en la carpeta `ia-puente` de este repo (instrucciones completas en su README). Lo que te falta:
+
+- [ ] Clave gratis de Gemini en aistudio.google.com (Get API key)
+- [ ] Clave de Grok en console.x.ai, con un límite de gasto
+- [ ] En la Terminal: `cd ia-puente`, `npx wrangler login` y cargar los tres secretos (`XAI_API_KEY`, `GEMINI_API_KEY`, `ACCESS_TOKEN`)
+- [ ] `npx wrangler deploy` y copiar la URL `https://ia-puente.TU-CUENTA.workers.dev/mcp/TU_TOKEN`
+- [ ] En claude.ai: configuración de conectores → agregar conector personalizado → pegar la URL
+- [ ] En Claude Code: `claude mcp add --transport http ia-puente URL`
+
+Si preferís que lo haga Claude:
 
 ```prompt
-Creá en un repo nuevo [ia-puente] un servidor MCP remoto en Cloudflare Workers (TypeScript) con tres herramientas: preguntar_grok, preguntar_gemini y segunda_opinion (manda el mismo prompt a ambos en paralelo y devuelve las respuestas lado a lado). Las claves XAI_API_KEY y GEMINI_API_KEY van como secretos de wrangler, nunca en el código. Protegelo con un token propio, poné límite diario de uso, pruebas, README en español y los pasos para agregarlo como conector personalizado en claude.ai y en Claude Code. Abrí PR, no publiques sin mi OK.
+(Ya está hecho; este prompt sirve para rehacerlo o mejorarlo.) Creá en un repo nuevo [ia-puente] un servidor MCP remoto en Cloudflare Workers (TypeScript) con tres herramientas: preguntar_grok, preguntar_gemini y segunda_opinion (manda el mismo prompt a ambos en paralelo y devuelve las respuestas lado a lado). Las claves XAI_API_KEY y GEMINI_API_KEY van como secretos de wrangler, nunca en el código. Protegelo con un token propio, poné límite diario de uso, pruebas, README en español y los pasos para agregarlo como conector personalizado en claude.ai y en Claude Code. Abrí PR, no publiques sin mi OK.
 ```
 
 Después, con el conector andando:
