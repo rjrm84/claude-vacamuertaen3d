@@ -38,6 +38,12 @@ MODO EXIGENTE: lanzamiento de [producto, por ejemplo MAQUIN4] en 30 días. Usá 
 Quiero ser la referencia número 1 en español sobre trabajo y tecnología en Vaca Muerta. Investigá quién ocupa hoy ese lugar en cada red, en Google y en las respuestas de IA. Diseñá la estrategia de 12 meses para superarlos con hitos trimestrales, y empezá por lo que pueda hacerse esta semana.
 ```
 
+## Criterio de "terminado"
+
+```prompt
+Antes de entregarme [trabajo], revisalo con un agente que no lo hizo y que lo rechace si: no tiene números con fuente, no dice cuánta plata mueve, no supera lo que publica mi mejor competidor, o no deja algo hecho hoy. Corregí hasta que pase y recién ahí entregámelo, con la lista de lo que el revisor rechazó.
+```
+
 ## Con otras IA
 
 ```prompt

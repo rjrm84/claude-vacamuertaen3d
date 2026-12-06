@@ -9,11 +9,11 @@
 | **Instrucciones del Proyecto** | Texto fijo que Claude lee en cada chat del Proyecto |
 | **Memoria** | Lo que Claude recuerda de vos entre chats |
 | **Skill** | Receta experta que Claude carga para un tipo de tarea |
-| **Plugin** | Paquete de skills, comandos y agentes |
+| **Plugin** | Paquete de skills, comandos y conectores; se manejan en la página Plugins (claude.ai/plugins) |
 | **Conector** | Acceso de Claude a una app tuya (vidIQ, Gmail, GitHub…) |
 | **Agente** | Otra instancia de Claude que hace una parte del trabajo en paralelo |
-| **Tarea programada** | Pedido que Claude ejecuta solo en un horario |
-| **Modelo** | La versión de Claude (Opus, Sonnet, Haiku…) |
+| **Tarea programada** | Pedido que Claude ejecuta solo en un horario, en la nube (menú Programadas) |
+| **Modelo** | La versión de Claude (hoy: Opus 5.5, Sonnet 5.5, Haiku 5.5, Fable 5.2) |
 | **Contexto** | Todo lo que Claude tiene presente en un chat |
 | **Entregable / artefacto** | Doc, planilla, slides o diseño que Claude crea y podés editar |
 | **Claude Code** | El agente de programación de Claude |

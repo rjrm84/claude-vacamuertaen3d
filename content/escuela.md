@@ -28,6 +28,10 @@ Armá la estrategia de venta del libro: tiendas digitales donde publicarlo, prec
 Diseñá un curso pago "Cómo entrar a trabajar a Vaca Muerta": módulos, duración, ejercicios con los simuladores, certificado, precio, página de venta y 5 correos de lanzamiento. Decime dónde alojarlo y cómo cobrar.
 ```
 
+```prompt
+Antes de producir el curso, validá la demanda en 14 días: escribí la página de preventa con precio de lanzamiento y fecha, 3 videos que la empujen, el mensaje para el canal de WhatsApp y el correo a la lista. Definí la meta mínima de reservas para seguir adelante y qué hago si no se llega (ajustar promesa, precio o tema).
+```
+
 ## Biblioteca
 
 ```prompt

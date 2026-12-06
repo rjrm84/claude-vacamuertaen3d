@@ -1,6 +1,6 @@
 # Memoria
 
-Claude guarda entre chats lo importante sobre vos y tu marca: quién sos, tus productos, decisiones y preferencias. La manejás hablando, sin menús.
+Claude guarda entre chats lo importante sobre vos y tu marca: quién sos, tus productos, decisiones y preferencias. La manejás hablando o desde Configuración > Your Claude.
 
 ## Comandos de memoria
 
@@ -17,11 +17,18 @@ Claude guarda entre chats lo importante sobre vos y tu marca: quién sos, tus pr
 > [!INFO]
 > Lo que guardás a pedido se guarda en el momento. Además, Claude va archivando solo lo importante de cada charla. No hace falta que repitas datos que ya sabe.
 
+## Ver y editar a mano
+
+Configuración > **Your Claude** > **Manage** al lado de *Your memory*. La memoria se ordena por **temas**: abrís uno, lo editás con el lápiz o lo borrás. En Pro, Max y Ultra, Claude además repasa la memoria en segundo plano: une notas repetidas y pasa lo viejo a un apartado de historial (no inventa datos nuevos).
+
 ## Apagar, pausar o separar
 
-- **Apagar la memoria del todo:** Claude no puede hacerlo solo. Se hace en la configuración, con la opción *Generar memoria a partir del historial de chats*.
-- **Chat incógnito:** no usa ni guarda memoria. Ideal para pruebas.
-- **Memoria por Proyecto:** cada Proyecto tiene su ajuste de memoria en su propia página: puede compartirse con tus chats generales o quedar separada. Separala si no querés que la marca se mezcle con tu trabajo en la empresa.
+- **Apagar la memoria del todo:** Claude no puede hacerlo solo. Se hace en Configuración > Your Claude, con *Generar memoria a partir de los chats*. También están **Pausar** y **Reiniciar** (reiniciar borra todo, incluida la memoria de los Proyectos).
+- **Un chat sin memoria:** en el menú **+**, apagá *Memoria* antes del primer mensaje. El chat queda en tu historial.
+- **Chat incógnito** (ícono del fantasma): no usa ni guarda memoria ni queda en el historial. Ideal para pruebas.
+- **Memoria por Proyecto:** cada Proyecto tiene memoria propia y además usa la de tu cuenta. Para que quede totalmente separado, apagá *Usar memoria de la cuenta* en la página del Proyecto. Separalo si no querés que la marca se mezcle con tu trabajo en la empresa.
+- **Temas sensibles** (salud, religión, política, etc.): no se guardan salvo que actives *Incluir temas sensibles en la memoria*.
+- **Importar y exportar:** podés traer memorias de otras IA o exportar la de Claude (función experimental).
 
 ## Qué conviene guardar
 

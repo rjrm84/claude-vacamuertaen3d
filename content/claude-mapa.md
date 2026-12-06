@@ -7,7 +7,7 @@ Todo lo que Claude puede hacer, ordenado por dónde lo usás y para qué te sirv
 | Lugar | Qué es | Uso en tu proyecto |
 | --- | --- | --- |
 | **App de Claude** (web, escritorio y celular) | El chat principal, con Proyectos, archivos, búsqueda web, memoria y entregables | Todo el trabajo diario |
-| **App de escritorio** | Además: navegador integrado, acceso a carpetas de tu compu y uso de la computadora | Que Claude opere Meta Business Suite, tu web o apps del escritorio |
+| **App de escritorio** | Además: navegador integrado, acceso a carpetas de tu compu y uso de la computadora (necesitan la app abierta) | Que Claude opere Meta Business Suite, tu web o apps del escritorio |
 | **App del celular** | Chat, voz y fotos | Grabar ideas por voz en el yacimiento, sacar foto a un equipo y pedir guion |
 | **Modo voz** | Hablar con Claude (también en CarPlay) | Pensar ideas manejando a la locación |
 | **Claude Code** | Agente de programación (terminal, web, escritorio) | Programar los simuladores y la web en el repo |
@@ -17,34 +17,40 @@ Todo lo que Claude puede hacer, ordenado por dónde lo usás y para qué te sirv
 
 ## Los modelos: cuál elegir
 
+Modelos vigentes (diciembre 2026, según la documentación oficial de Anthropic): **Opus 5.5**, **Sonnet 5.5**, **Haiku 5.5** y **Fable 5.2**.
+
 | Modelo | Cuándo usarlo |
 | --- | --- |
-| **Opus** (el más potente para el día a día) | Estrategia, código difícil, física del simulador, modo exigente, análisis largos |
-| **Sonnet** | Equilibrio: guiones, planes, la mayoría de las tareas |
-| **Haiku** | Rápido y barato: captions, correcciones, traducciones, resúmenes |
-| **Fable / Mythos** (gama más alta) | Problemas excepcionalmente complejos, si tu plan lo incluye |
+| **Opus 5.5** (el recomendado para casi todo) | Estrategia, código difícil, física del simulador, modo exigente, trabajos largos con agentes |
+| **Sonnet 5.5** | El mejor equilibrio velocidad/calidad: guiones, planes, producción en serie |
+| **Haiku 5.5** | El más rápido: captions, correcciones, traducciones, resúmenes, clasificar comentarios |
+| **Fable 5.2** (gama Mythos) | Razonamiento muy exigente y tareas largas de varios pasos, si tu plan lo incluye |
 
 > [!TIP]
-> Podés cambiar de modelo en medio de un chat. Estrategia con el más potente y producción en serie con uno más liviano: rinde más y gasta menos.
+> Podés cambiar de modelo en medio de un chat. Estrategia con Opus o Fable y producción en serie con Sonnet o Haiku: rinde más y gasta menos.
+
+> [!INFO]
+> Chat y Cowork ahora son **una sola conversación**: no elegís modo. Claude decide si responde, busca, corre código o entrega un archivo terminado. Todo queda en una sola lista de Recientes (web, escritorio y celular).
 
 ## Funciones dentro de la app
 
 | Función | Qué hace | Ejemplo para vacamuertaen3d |
 | --- | --- | --- |
-| **Proyectos** | Carpeta con instrucciones, archivos y chats | Todo lo de la marca en un lugar |
+| **Proyectos** | Carpeta con instrucciones, archivos, chats y memoria propia | Todo lo de la marca en un lugar |
+| **Instrucciones generales** | Reglas que valen para todas tus charlas (Configuración > Your Claude) | "Respondé en rioplatense y cerrá con el próximo paso" |
 | **Memoria** | Recuerda datos entre chats | Precios, nombres de productos, decisiones |
 | **Búsqueda web** | Busca información actual con fuentes | Noticias de Vaca Muerta, RIGI, precios de competidores |
-| **Investigación profunda** | Investiga muchas fuentes y arma un informe | Mercado de capacitación petrolera en Argentina |
+| **Investigación profunda** | Investiga muchas fuentes y arma un informe (escribí `/deep-research` o usá el botón +) | Mercado de capacitación petrolera en Argentina |
 | **Archivos** | Lee PDF, Excel, Word, imágenes, audio y video | Analizar tus métricas exportadas o un manual de equipo |
 | **Entregables** | Docs, planillas, presentaciones, diseños, tableros, pizarras | Ver [Docs, planillas, slides y diseños](#/artefactos) |
 | **Skills** | Recetas expertas | Ver [Skills](#/skills) |
 | **Conectores** | Acceso a tus apps | Ver [Conectores](#/conectores) |
 | **Agentes** | Varios Claude trabajando en paralelo | Benchmark de 10 cuentas a la vez |
-| **Tareas programadas** | Trabajo que corre solo en un horario | Reporte de los lunes, revisión de los domingos |
+| **Tareas programadas** | Trabajo que corre solo en la nube, aunque tu compu esté apagada (menú **Programadas**) | Reporte de los lunes, revisión de los domingos |
 | **Navegador integrado** | Claude navega y hace clics por vos | Configurar algo en tu web o en una red |
 | **Uso de la computadora** | Claude ve tu pantalla y usa apps | Exportar algo de un programa sin conector |
-| **Plugins** | Paquetes de skills, comandos y agentes | Los paquetes de redes y de pequeña empresa que ya tenés |
-| **Chat incógnito** | Chat que no usa ni guarda memoria | Pruebas o temas que no querés que queden |
+| **Plugins** | Paquetes de skills, comandos y conectores; se manejan desde la página **Plugins** (claude.ai/plugins) | Los paquetes de redes y de pequeña empresa que ya tenés |
+| **Chat incógnito** | Chat que no usa ni guarda memoria (tampoco crea archivos ni corre código) | Pruebas o temas que no querés que queden |
 
 ## Qué pedirle según lo que necesitás
 

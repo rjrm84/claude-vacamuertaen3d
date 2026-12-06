@@ -74,6 +74,26 @@ Usá segunda_opinion para preguntarles a Grok y Gemini [pregunta]. Compará con 
 > [!WARN]
 > Las APIs de xAI y Google cobran por uso. Poné un límite de gasto en cada consola y un tope diario en el servidor.
 
+## Triangulación: las tres IA, un solo resultado
+
+Cuando una decisión vale plata (precio, lanzamiento, tema de la serie del mes), hacé que las tres IA trabajen el mismo pedido con el **mismo formato de salida**, así Claude las compara sin perder tiempo.
+
+```prompt
+Vamos a triangular [decisión, por ejemplo: los 10 temas de video de enero]. 1) Hacé tu propuesta con búsqueda web y fuentes. 2) Consultá a Gemini y a Grok con la forma que tengamos disponible (conector propio, navegador integrado o, si no, escribime los prompts para pegar): Gemini (foco: búsquedas y videos que crecen en YouTube en español) y Grok (foco: lo que se discute hoy en X sobre Vaca Muerta y empleo petrolero), los dos con CONTEXTO.md, pidiendo la respuesta en esta tabla: idea | evidencia con link | potencial 1-10 | por qué ahora. 3) Con las respuestas, verificá cada link, descartá lo que no tenga evidencia, puntuá todo con el mismo criterio y entregame la lista final con la fuente de cada idea.
+```
+
+### Para Gemini (búsquedas y YouTube)
+
+```prompt
+[Pegar CONTEXTO.md]. Buscá en YouTube y Google Trends en español los temas sobre Vaca Muerta, petróleo y empleo técnico que crecieron en los últimos 30 días. Dame 10 en esta tabla: tema | 3 videos de referencia con link y vistas | por qué crece | ángulo que nadie cubre para un ingeniero con simuladores. No inventes cifras: si no tenés el dato, poné "sin dato".
+```
+
+### Para Grok (pulso de X)
+
+```prompt
+[Pegar CONTEXTO.md]. Revisá los posts de X de los últimos 7 días sobre Vaca Muerta, fractura, RIGI y búsquedas laborales en Neuquén. Dame las 10 discusiones con más interacción en esta tabla: tema | post de referencia con link | sentimiento | pregunta que la gente se hace | video de 30 segundos que la responde. Separá hechos de rumores.
+```
+
 ## La memoria compartida
 
 El archivo [`CONTEXTO.md`](https://github.com/rjrm84/claude-vacamuertaen3d/blob/main/CONTEXTO.md) de este repo resume la marca, los productos, las reglas y el objetivo. Pegalo al empezar con otra IA (formas 1 y 2) o hacé que el conector lo mande como contexto (forma 3).

@@ -69,7 +69,21 @@ Armá mi kit de medios: quién soy, audiencia por red, métricas (traelas de vid
 | Ingreso del mes | USD [meta] |
 
 ```prompt
-Estos son mis números de la semana: [visitas, emails, ventas, ingreso]. Compará con la semana anterior, decime dónde se traba el embudo y qué cambiar esta semana.
+Estos son mis números de la semana: visitas [n], emails nuevos [n], clics a la página de pago [n], ventas [n por producto], ingreso USD [n]. Calculá la conversión de cada paso del embudo, comparala con la semana anterior y con valores de referencia de productos digitales parecidos (citá la fuente). Señalá el paso más trabado y proponé UN experimento para esta semana: hipótesis, cambio exacto (texto, precio o diseño), métrica de éxito, cuántos días correrlo y qué hago si gana o pierde. Nada de consejos genéricos.
+```
+
+## Prompts de alto rendimiento
+
+```prompt
+Usá creator-monetization: armá la escalera de valor de vacamuertaen3d, del contenido gratis al plan Institucional (gratis → imán → pase mensual → pase anual → bundle con el libro → curso con certificado → Institucional). Para cada escalón: promesa en una línea, precio sugerido en USD y en pesos, qué lo hace irresistible (bonus, garantía, urgencia real, nunca inventada), a qué escalón lleva después y qué pieza de contenido lo vende. Marcá el escalón que hoy falta y que más plata deja, y escribí su página de venta completa.
+```
+
+```prompt
+Sprint de ingresos de 7 días: con lo que ya tengo (simuladores, Escuela, libro, 10K+ en IG), diseñá una acción por día para generar ventas esta semana sin producto nuevo: oferta, pieza de contenido, mensaje al canal de WhatsApp y correo. Dejá escritos todos los textos, ordená por ingreso esperado y decime qué número mirar cada noche para seguir o cortar.
+```
+
+```prompt
+Hacé un análisis de "por qué no me compran": con los comentarios de mis videos (vidIQ), las consultas de Gmail y mi página de pago, listá las 10 objeciones reales (precio, desconfianza, "no sé si me sirve", medios de pago desde Argentina). Para cada una: la respuesta exacta para la página de venta, un video corto que la derribe y una pregunta frecuente nueva.
 ```
 
 > [!WARN]

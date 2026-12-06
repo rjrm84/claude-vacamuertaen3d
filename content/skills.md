@@ -11,7 +11,7 @@ Una skill es una receta experta que Claude carga cuando hace falta: le dice paso
 Listame las skills que tengo instaladas, agrupadas por para qué sirven en vacamuertaen3d, con una línea de uso para cada una. Marcá las 10 que más me convienen para monetizar.
 ```
 
-- Para activarlas, desactivarlas o subir nuevas, entrá a la configuración de Claude, en la parte de skills o capacidades.
+- Para activarlas, desactivarlas, compartirlas o subir nuevas, entrá a la página **Plugins** (menú lateral o claude.ai/plugins). Ahí conviven skills, conectores y plugins, con filtros para ver cada tipo. Los plugins públicos vienen marcados como *Verified* o *Community*.
 
 ## Cómo invocarlas
 

@@ -74,6 +74,8 @@ Buscá en Drive mi planilla de ventas de pases, calculá ventas por mes, ticket 
 
 ## Conectores que podrías sumar
 
+Los conectores se agregan y se quitan desde la página **Plugins** (claude.ai/plugins), junto con skills y plugins. Ojo: quitar un plugin no desconecta su conector; eso se hace aparte.
+
 Preguntá: "¿Qué conectores existen para [Instagram / TikTok / WhatsApp / Mercado Pago / Stripe / Notion / Hotmart]?". Claude busca en el catálogo y te muestra los que se conectan con un clic.
 
 ```prompt

@@ -35,6 +35,16 @@ Analizá estos videos de la competencia con vidIQ y viral-reverse-engineering: [
 Con vidIQ buscá outliers del nicho petrolero y de ingeniería en español e inglés del último mes (videos que superaron 5 veces el promedio de su canal). Explicá el patrón y adaptá 5 ideas a vacamuertaen3d.
 ```
 
+## Matriz para superarlos
+
+```prompt
+Usá competitor-analysis: armá una planilla con mis 5 competidores principales [links] y yo, puntuando de 1 a 10: frecuencia, calidad de hook, retención estimada, profundidad técnica, producto pago, precio, embudo, SEO, presencia en respuestas de IA. Para cada competidor marcá su punto más fuerte (no lo ataco de frente) y su punto más débil (lo ataco ya). Cerrá con mi "ventaja injusta" (simuladores con física real, 19 años de campo) y 5 jugadas que la explotan y que ellos no pueden copiar en 90 días.
+```
+
+```prompt
+Auditoría de visibilidad en IA: escribime 10 preguntas que haría alguien que quiere trabajar en Vaca Muerta o busca un simulador de perforación ("¿cuál es el mejor simulador de perforación en español?", "¿cómo entro a trabajar a Vaca Muerta?"). Respondelas vos con búsqueda web y decime en cuáles aparece vacamuertaen3d y quién aparece en su lugar. Después dame las mismas 10 preguntas listas para pegar en Gemini y Grok, y cuando te traiga sus respuestas, armá con ai-search-optimization el plan para aparecer en todas.
+```
+
 ## Rutina de benchmark
 
 | Frecuencia | Qué | Cómo |

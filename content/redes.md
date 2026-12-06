@@ -9,6 +9,10 @@ Usá batch-content-plan y vidIQ: planificá los 5 videos semanales de [mes] para
 ```
 
 ```prompt
+Versión exigente: antes de planificar, traé con vidIQ mis 10 mejores videos de los últimos 90 días y sacá el patrón (tema, duración, tipo de hook, segundo en que cae la retención). Planificá los 5 videos de la semana con ese patrón y, para cada uno: 2 hooks para probar (A/B), guion con un "giro" a mitad de video para sostener la retención, CTA rotado (un producto distinto por video), palabra clave para comentario → DM y la meta de guardados y compartidos. Al final, decime qué video tiene más chance de explotar y por qué.
+```
+
+```prompt
 Usá viral-reverse-engineering sobre mis 5 videos con más vistas y los 5 con menos (traelos con vidIQ). Decime el patrón que funciona y reescribí los 3 peores con ese patrón.
 ```
 

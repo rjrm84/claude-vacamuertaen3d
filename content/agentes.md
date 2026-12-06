@@ -22,7 +22,12 @@ Usá agentes en paralelo: uno analiza mis redes con vidIQ, otro la web y el SEO,
 
 ## Tareas programadas
 
-Una tarea programada es un pedido que Claude ejecuta solo en un horario (cada lunes, cada domingo, una vez el día 1). Cada ejecución arranca de cero, por eso el pedido tiene que ser completo.
+Una tarea programada es un pedido que Claude ejecuta solo en un horario (cada hora, cada día, días hábiles, cada semana o a pedido). Corre **en la nube**, aunque tu compu esté apagada o la app cerrada. Cada ejecución arranca de cero, por eso el pedido tiene que ser completo.
+
+- **Crearla:** pedila en cualquier chat ("todos los lunes a las 8:40…") y tocá *Programar*, o andá a **Programadas** en el menú lateral > *Nueva tarea*.
+- **Manejarla:** desde **Programadas** ves corridas pasadas y próximas, editás el pedido, el horario o el modo de aprobación, la pausás o la corrés en el momento.
+- **Aprobaciones:** si un conector está en "Preguntar siempre", la tarea puede quedar esperando tu OK o terminar sin esa herramienta. Para lo que corre sin vos, dejá en automático solo lo que no publica ni envía.
+- **Si necesita tu compu** (carpetas locales, Chrome): activá *Requerir esta computadora*; solo corre con la compu despierta y la app abierta.
 
 ```prompt
 Creá una tarea programada todos los lunes a las 8:40 (hora de Argentina): traer con vidIQ las métricas de la semana de IG, TikTok y YouTube, comparar con la semana anterior y con 3 competidores, y mandarme el reporte con las 3 decisiones de la semana.
@@ -49,7 +54,7 @@ En el repo de la web, agregá a PetroK4 [función]. Antes escribí la especifica
 
 ## Plugins
 
-Un plugin agrupa skills, comandos y agentes. Ya tenés el de redes sociales, el de pequeña empresa, el de producto, el de diseño y el de ingeniería. Podés crear uno propio de vacamuertaen3d con tus skills.
+Un plugin agrupa skills, comandos y conectores, y se maneja desde la página **Plugins**. Ya tenés el de redes sociales, el de pequeña empresa, el de producto, el de diseño y el de ingeniería. Podés crear uno propio de vacamuertaen3d con tus skills.
 
 ```prompt
 Armame un plugin propio de vacamuertaen3d que junte mis skills (vista-explosionada, reporte-semanal, propuesta-institucional) y un comando /semana que haga la rutina completa del lunes.

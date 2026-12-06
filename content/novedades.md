@@ -18,6 +18,23 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ## Historial
 
+### 6 de diciembre de 2026: revisión de los domingos
+
+**Vigencia (verificado en la documentación oficial de Anthropic):**
+- Modelos actualizados: Opus 5.5 (recomendado), Sonnet 5.5, Haiku 5.5 y Fable 5.2 (gama Mythos).
+- Chat y Cowork ahora son una sola conversación: Claude elige la herramienta. `/deep-research` para investigación profunda.
+- Skills, conectores y plugins se manejan desde la página **Plugins** (claude.ai/plugins).
+- Memoria: se edita por temas en Configuración > Your Claude; memoria propia por Proyecto con opción de separarla de la cuenta; memoria apagable por chat; temas sensibles opcionales; importar y exportar.
+- Tareas programadas: corren en la nube con la compu apagada, se manejan desde **Programadas** y tienen modo de aprobación.
+- Instrucciones generales: ahora en Configuración > Your Claude. El chat incógnito no crea archivos ni corre código.
+
+**Prompts nuevos y mejorados:**
+- Monetización: escalera de valor, sprint de ingresos de 7 días, "por qué no me compran" y diagnóstico semanal del embudo con experimento.
+- Benchmark: matriz para superar a la competencia y auditoría de visibilidad en IA (Claude + Gemini + Grok).
+- Claude + Gemini + Grok: método de triangulación con formato de salida común y prompts nuevos para cada IA.
+- Redes: plan semanal exigente con patrón de los mejores videos, hooks A/B y CTA rotado.
+- Modo exigente: criterio de "terminado" con revisor. Escuela: validación de preventa antes de producir un curso.
+
 ### 6 de diciembre de 2026: guía ampliada
 
 - Auditoría de todos los repos activos con las necesidades ordenadas por impacto y su prompt.
