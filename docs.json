@@ -1,7 +1,8 @@
 {
-  "updated": "7 de diciembre de 2026 (calendario sugerido 15-31 dic)",
+  "updated": "7 de diciembre de 2026 (auditoría de competencia y calendario corregido)",
   "quick": [
     "calendario",
+    "competencia",
     "auditoría",
     "MAQUIN4",
     "ECC",
@@ -315,6 +316,22 @@
             "benchmark",
             "competencia",
             "redes"
+          ]
+        },
+        {
+          "id": "competencia",
+          "file": "competencia.md",
+          "title": "Auditoría de competencia y plan a 90 días",
+          "icon": "🥊",
+          "desc": "Cuentas del nicho verificadas, plan para superarlas, enero y prompts generativos.",
+          "tags": [
+            "competencia",
+            "benchmark",
+            "redes",
+            "TikTok",
+            "YouTube",
+            "Grok",
+            "Gemini"
           ]
         },
         {
