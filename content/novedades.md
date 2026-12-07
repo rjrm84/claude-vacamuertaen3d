@@ -20,7 +20,7 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ### 7 de diciembre de 2026 (noche): regalo «Mapa de Vaca Muerta»
 
-- Nuevo PDF para la comunidad: [Mapa de Vaca Muerta](descargas/mapa-vaca-muerta.pdf), con el viaje de un barril del pozo al buque. Se entrega por mensaje a quien comente MILLÓN.
+- Nuevo PDF para la comunidad: [Mapa de Vaca Muerta](descargas/mapa-vaca-muerta.pdf), con límites provinciales reales, 12 bloques con su operadora, plantas, refinerías, ductos y puertos, más el viaje de un barril del pozo al buque. Se entrega por mensaje a quien comente MILLÓN.
 
 ### 7 de diciembre de 2026 (tarde): auditoría de competencia y calendario corregido
 
