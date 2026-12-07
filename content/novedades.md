@@ -18,6 +18,10 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ## Historial
 
+### 7 de diciembre de 2026: MAQUIN4 llega a 11 equipos
+
+- PR #115 en producción: bomba triplex (BO-04), boca de pozo con bombeo mecánico (BP-03), separador trifásico (SE-02) y tanque API 650 (TQ-01).
+
 ### 7 de diciembre de 2026: calendario sugerido de publicaciones
 
 - Página nueva [Calendario sugerido de publicaciones](#/calendario): 13 reels del 15 al 31 de diciembre, triangulados con Claude, Grok y Gemini y con cada link verificado. Cada reel trae descripción, vista explosionada, render, voz en off de Francisco, libreto con tiempos, fuente y prompt listo para crearlo uno por uno. Los prompts no dependen de vidIQ: sirven en Claude, Grok o Gemini y siempre piden la voz en off.
