@@ -130,7 +130,10 @@ Con engineering:testing-strategy armá pruebas para MAQUIN4: permisos con cobro 
 
 ## Caché: subir la versión en cada cambio
 
-El navegador guarda `app.js` hasta 4 horas. Después de cada cambio en MAQUIN4, subí el número en `site/maquin4/index.html` (hoy `app.js?v=3`; el próximo cambio, `?v=4`) para que los usuarios vean la versión nueva enseguida.
+El navegador guarda los archivos JS hasta 4 horas. En cada cambio de MAQUIN4 hay que subir **un solo número** en `site/maquin4/index.html`: el `?v=` de `app.js` y el de todas las entradas del import map, que hoy están en `v=6` (el próximo cambio, `v=7`). El import map pone la versión a cada módulo (paywall, membresía, equipos, etc.) sin tocar el código.
+
+> [!WARN]
+> Si se sube solo `app.js?v=` y no el import map, quien tenga módulos viejos en caché ve la página rota. Eso pasó el 07/12/2026 con `paywall.js`.
 
 ```prompt
 Agregá a MAQUIN4 dos equipos más del catálogo: [códigos, por ejemplo BO-04 y BP-03], con el mismo nivel que la bomba de fractura (11 piezas en 3D, plan, ronda, escenario, LOTO sin pistas, diagnóstico y quiz balanceado). Sumalos a test/maquin4-contenido.test.js, subí la versión de app.js, probalos en el navegador y abrime el PR.

@@ -18,6 +18,12 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ## Historial
 
+### 7 de diciembre de 2026: MAQUIN4 y OILK4 listos para Play
+
+- Mergeados los PR de las apps de Play: OILK4 (#113, con verificación de compras en el Worker) y MAQUIN4 (#111, modo tienda con créditos). La web no cambia; el modo tienda solo se activa dentro de la app.
+- Arreglada la caché de MAQUIN4: ahora todos los módulos llevan versión (import map, `v=6`). Ver la nota en [MAQUIN4](#/p/maquin4).
+- Cerrados los PR viejos #29, #33 y #34. No queda ningún PR abierto.
+
 ### 7 de diciembre de 2026: MAQUIN4 llega a 11 equipos
 
 - PR #115 en producción: bomba triplex (BO-04), boca de pozo con bombeo mecánico (BP-03), separador trifásico (SE-02) y tanque API 650 (TQ-01).
