@@ -18,6 +18,10 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ## Historial
 
+### 7 de diciembre de 2026: calendario sugerido de publicaciones
+
+- Página nueva [Calendario sugerido de publicaciones](#/calendario): 13 reels del 15 al 31 de diciembre, triangulados con Claude, Grok y Gemini y con cada link verificado. Cada reel trae descripción, vista explosionada, render, voz en off de Francisco, libreto con tiempos, fuente y prompt listo para crearlo uno por uno.
+
 ### 7 de diciembre de 2026: MAQUIN4 crece (en producción)
 
 - Los tres PR se mergearon y se publicaron en vacamuertaen3d.com. El Worker del cobro también quedó desplegado y verificado.

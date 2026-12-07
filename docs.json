@@ -1,6 +1,7 @@
 {
-  "updated": "6 de diciembre de 2026 (con MAQUIN4 y conector ia-puente)",
+  "updated": "7 de diciembre de 2026 (calendario sugerido 15-31 dic)",
   "quick": [
+    "calendario",
     "auditoría",
     "MAQUIN4",
     "ECC",
@@ -274,6 +275,20 @@
             "TikTok",
             "Instagram",
             "YouTube",
+            "contenido"
+          ]
+        },
+        {
+          "id": "calendario",
+          "file": "calendario.md",
+          "title": "Calendario sugerido de publicaciones",
+          "icon": "📅",
+          "desc": "15 al 31 de diciembre: 13 reels con libreto, voz en off, render y prompt listo.",
+          "tags": [
+            "calendario",
+            "redes",
+            "reels",
+            "vidIQ",
             "contenido"
           ]
         },
