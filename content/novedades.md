@@ -20,6 +20,7 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ### 7 de diciembre de 2026 (tarde): auditoría de competencia y calendario corregido
 
+- **7/12/2026** · Nuevo regalo para la comunidad: [Mapa de Vaca Muerta (PDF)](descargas/mapa-vaca-muerta.pdf), con el viaje de un barril del pozo al buque. Se entrega por mensaje a quien comente MILLÓN.
 - Página nueva [Auditoría de competencia y plan a 90 días](#/competencia): 11 cuentas del nicho verificadas abriendo cada perfil, triangulada con Grok y Gemini (de los 11 canales que propuso Gemini, 7 no existían y se descartaron), los 4 patrones que ganan, plan a 90 días puntuado, calendario de la primera quincena de enero y prompts generativos por serie.
 - [Calendario sugerido](#/calendario) cruzado contra lo ya publicado en Instagram: se reemplazaron 4 temas repetidos (barco de GNL, Mendoza, árbol de Navidad y empleo de GNL) por antorcha, cementación y pesca con demanda probada; el árbol queda como repost. Ganchos sin preguntas, cierres que piden compartir o guardar y horario sugerido 19:00.
 - Prueba real: Grok y Gemini generaron la escena del reel del 15/12 en 9:16 con audio.
