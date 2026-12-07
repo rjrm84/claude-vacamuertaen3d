@@ -3,12 +3,12 @@
 Revisión completa de MAQUIN4 (diciembre 2026): qué es hoy, qué corregir y qué le falta para vender más. Se probó en navegador de escritorio y de celular, y se corrieron sus pruebas automáticas (14 de 14 OK).
 
 > [!INFO]
-> **Avance (7 de diciembre de 2026):** hay tres PR listos para revisar en el repo de la web:
-> - #104, con los datos técnicos corregidos y el quiz sin pistas;
-> - #106, con el refuerzo del cobro;
-> - #107, con dos equipos nuevos: **bomba de fractura (FR-01)** y **árbol de producción (BP-02)**. Con ellos, MAQUIN4 pasa a 5 equipos jugables.
+> **En producción desde el 7 de diciembre de 2026:**
+> - datos técnicos corregidos y quiz sin pistas (#104);
+> - cobro reforzado (#106);
+> - **bomba de fractura (FR-01)** y **árbol de producción (BP-02)** (#107).
 >
-> Conviene mergear primero el #104.
+> MAQUIN4 tiene **5 equipos jugables**. Las secciones de abajo quedan como referencia de lo que se hizo y de lo que falta (PWA, rendimiento, accesibilidad, SEO).
 
 ## Qué es hoy
 

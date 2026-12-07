@@ -18,7 +18,9 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ## Historial
 
-### 7 de diciembre de 2026: MAQUIN4 crece
+### 7 de diciembre de 2026: MAQUIN4 crece (en producción)
+
+- Los tres PR se mergearon y se publicaron en vacamuertaen3d.com. El Worker del cobro también quedó desplegado y verificado.
 
 - PR #104: datos técnicos corregidos (desbalance de corrientes, ISO 20816-3, orden de cierre de la bomba) y quiz sin pistas, con una prueba automática que lo controla.
 - PR #106: cobro reforzado (prueba gratis al entrar, sin abrir candados si falla la API, contador por dispositivo en el servidor, licencia Pro en hasta 2 dispositivos, sin email en el token).
