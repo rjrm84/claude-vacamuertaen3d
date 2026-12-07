@@ -6,9 +6,10 @@ Revisión completa de MAQUIN4 (diciembre 2026): qué es hoy, qué corregir y qu�
 > **En producción desde el 7 de diciembre de 2026:**
 > - datos técnicos corregidos y quiz sin pistas (#104);
 > - cobro reforzado (#106);
-> - **bomba de fractura (FR-01)** y **árbol de producción (BP-02)** (#107).
+> - **bomba de fractura (FR-01)** y **árbol de producción (BP-02)** (#107);
+> - **válvula esférica con trunnion (VA-02)** y **compresor reciprocante de gas (CO-01)** (#109).
 >
-> MAQUIN4 tiene **5 equipos jugables**. Las secciones de abajo quedan como referencia de lo que se hizo y de lo que falta (PWA, rendimiento, accesibilidad, SEO).
+> MAQUIN4 tiene **7 equipos jugables**. Las secciones de abajo quedan como referencia de lo que se hizo y de lo que falta (PWA, rendimiento, accesibilidad, SEO).
 
 ## Qué es hoy
 
@@ -125,3 +126,11 @@ Con engineering:testing-strategy armá pruebas para MAQUIN4: permisos con cobro 
 
 > [!TIP]
 > En Claude Code con ECC: `plan` para cada punto, `tdd` para el cobro y `code-review` antes del PR. Con GateGuard activo, Claude lee los equipos antes de tocarlos.
+
+## Caché: subir la versión en cada cambio
+
+El navegador guarda `app.js` hasta 4 horas. Después de cada cambio en MAQUIN4, subí el número en `site/maquin4/index.html` (`app.js?v=2` → `?v=3`) para que los usuarios vean la versión nueva enseguida.
+
+```prompt
+Agregá a MAQUIN4 dos equipos más del catálogo: [códigos, por ejemplo BO-04 y BP-03], con el mismo nivel que la bomba de fractura (11 piezas en 3D, plan, ronda, escenario, LOTO sin pistas, diagnóstico y quiz balanceado). Sumalos a test/maquin4-contenido.test.js, subí la versión de app.js, probalos en el navegador y abrime el PR.
+```

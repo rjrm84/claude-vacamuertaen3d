@@ -24,6 +24,8 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ### 7 de diciembre de 2026: MAQUIN4 crece (en producción)
 
+- PR #109 y #110: válvula esférica con trunnion (VA-02) y compresor reciprocante de gas (CO-01). MAQUIN4 tiene 7 equipos jugables, con la versión de app.js actualizada para que los navegadores los vean enseguida.
+
 - Los tres PR se mergearon y se publicaron en vacamuertaen3d.com. El Worker del cobro también quedó desplegado y verificado.
 
 - PR #104: datos técnicos corregidos (desbalance de corrientes, ISO 20816-3, orden de cierre de la bomba) y quiz sin pistas, con una prueba automática que lo controla.
