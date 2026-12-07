@@ -18,6 +18,12 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ## Historial
 
+### 7 de diciembre de 2026: MAQUIN4 crece
+
+- PR #104: datos técnicos corregidos (desbalance de corrientes, ISO 20816-3, orden de cierre de la bomba) y quiz sin pistas, con una prueba automática que lo controla.
+- PR #106: cobro reforzado (prueba gratis al entrar, sin abrir candados si falla la API, contador por dispositivo en el servidor, licencia Pro en hasta 2 dispositivos, sin email en el token).
+- PR #107: dos equipos nuevos, bomba de fractura (FR-01) y árbol de producción (BP-02): MAQUIN4 pasa a 5 equipos.
+
 ### 6 de diciembre de 2026 (noche): MAQUIN4 y conector propio
 
 - Página nueva **MAQUIN4 a fondo**: tres datos técnicos para corregir, sesgo del quiz, cobro, PWA, rendimiento, accesibilidad y SEO, con sus prompts.
