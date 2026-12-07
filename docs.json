@@ -1,6 +1,7 @@
 {
   "updated": "2026-12-07",
   "quick": [
+    "reels",
     "calendario",
     "competencia",
     "auditoría",
@@ -291,6 +292,22 @@
             "reels",
             "vidIQ",
             "contenido"
+          ]
+        },
+        {
+          "id": "agente-reels",
+          "file": "agente-reels.md",
+          "title": "Agente de reels",
+          "icon": "🎬",
+          "desc": "Arma reels con Grok + Gemini, les pone la marca y voz, y los publica solo.",
+          "tags": [
+            "reels",
+            "agentes",
+            "automatización",
+            "Grok",
+            "Gemini",
+            "vidIQ",
+            "redes"
           ]
         },
         {

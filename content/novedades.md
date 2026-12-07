@@ -18,6 +18,10 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ## Historial
 
+### 7 de diciembre de 2026 (noche): agente de reels
+
+- Nueva página [Agente de reels](#/agente-reels): arma reels con ganchos triangulados entre Grok, Gemini y Claude, render 3D de Gemini, marca de la vaca, voz en off, y los publica uno por día desde una cola aprobada.
+
 ### 7 de diciembre de 2026 (noche): regalo «Mapa de Vaca Muerta»
 
 - Nuevo PDF para la comunidad: [Mapa de Vaca Muerta](descargas/mapa-vaca-muerta.pdf), con límites provinciales reales, 12 bloques con su operadora, plantas, refinerías, ductos y puertos, más el viaje de un barril del pozo al buque. Se entrega por mensaje a quien comente MILLÓN.
