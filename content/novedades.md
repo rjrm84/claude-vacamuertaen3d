@@ -18,6 +18,10 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ## Historial
 
+### 9 de diciembre de 2026: Gemini a fondo
+
+- Nueva página [Gemini a fondo: prompts](#/gemini): voz en off con acento rioplatense en AI Studio, verificación de datos con el botón "G", imágenes con Nano Banana (personaje fijo y texto en la imagen), resumen de YouTube, quizzes, Deep Research e instrucciones para tres Gems (Verificador VM, Guionista de reels y Redactor de la Escuela).
+
 ### 7 de diciembre de 2026 (noche): agente de reels
 
 - Nueva página [Agente de reels](#/agente-reels): arma reels con ganchos triangulados entre Grok, Gemini y Claude, render 3D de Gemini, marca de la vaca, voz en off, y los publica uno por día desde una cola aprobada.

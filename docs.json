@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "quick": [
     "reels",
     "calendario",
@@ -409,6 +409,20 @@
             "Grok",
             "otras IA",
             "conectores"
+          ]
+        },
+        {
+          "id": "gemini",
+          "file": "gemini.md",
+          "title": "Gemini a fondo: prompts",
+          "icon": "✨",
+          "desc": "Voz rioplatense, Nano Banana, verificación, Gems y Deep Research.",
+          "tags": [
+            "Gemini",
+            "voz",
+            "imágenes",
+            "otras IA",
+            "prompts"
           ]
         }
       ]

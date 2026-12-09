@@ -16,6 +16,9 @@
 > [!TIP]
 > Recomendación: empezá ya con la forma 2 y pedile a Claude que te construya la forma 3 en tu Cloudflare. Ya tenés en el repo de sinestesia un Worker que guarda una clave de IA en el servidor: es la misma idea.
 
+> [!TIP]
+> Los prompts para usar Gemini directamente (voz rioplatense, Nano Banana, Gems y más) están en [Gemini a fondo](#/gemini).
+
 ## Quién hace qué
 
 | IA | Úsala para |
