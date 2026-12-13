@@ -44,6 +44,22 @@ Listame mis tareas programadas, cuándo corren y para qué sirven. Proponé cuá
 > [!INFO]
 > Esta guía tiene su propia tarea programada: **todos los domingos** Claude la revisa, la actualiza y deja el cambio en [Novedades](#/novedades).
 
+## Claude Duet: el socio que te avisa solo
+
+Claude Duet salió de la vista previa en diciembre de 2026. Es una app aparte (iOS, Android y claude.ai) con una sola conversación: Claude mira tus apps conectadas, te manda un brief a la mañana y te escribe cuando algo necesita tu atención. Trae tu memoria, skills y conectores, así que casi no hay que configurar nada. Está en los planes Pro, Max, Ultra y Team.
+
+| Tareas programadas | Claude Duet |
+| --- | --- |
+| Corren a la hora que fijás, con un pedido cerrado | Revisa en segundo plano y decide cuándo avisarte |
+| Ideales para reportes fijos (lunes, domingos) | Ideal para lo que no espera: una consulta del Institucional, una venta fallida, un comentario caliente |
+
+> [!WARN]
+> Duet pide tu OK antes de lo importante (mandar un correo, comprar), pero no siempre pregunta en lo que ya le programaste. Lo que revisa en segundo plano consume tu mismo límite de uso: pedile pocos chequeos y bien elegidos. Desconectá las apps que no necesite.
+
+```prompt
+Sos mi socio de ventas en vacamuertaen3d. Cada mañana a las 8:00 (hora de Argentina) mandame un brief de 5 líneas como máximo: 1) consultas nuevas de institutos, empresas o sponsors en Gmail, con un borrador de respuesta listo (no lo envíes); 2) reuniones del día en Calendar y qué llevar a cada una; 3) el comentario o mensaje con más intención de compra de las últimas 24 h y la respuesta sugerida; 4) un número del embudo que se haya movido mucho respecto de la semana anterior. Avisame en el momento, sin esperar al brief, solo si entra una consulta del plan Institucional o un pedido de factura. No me escribas por nada más.
+```
+
 ## Claude Code: programar los simuladores
 
 Claude Code es el agente de programación. Trabaja dentro de tu repo: lee el código, corre pruebas, cambia archivos y abre PR. Lo usás desde la web, la terminal o el escritorio, o pidiéndole a Claude en este chat que trabaje en el repo.

@@ -18,6 +18,23 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ## Historial
 
+### 13 de diciembre de 2026: revisión de los domingos
+
+**Vigencia (verificado en la documentación oficial de Anthropic):**
+- Modelos sin cambios: Opus 5.5 (recomendado), Sonnet 5.5, Haiku 5.5 y Fable 5.2.
+- Nuevo: **Claude Duet** salió de la vista previa (Pro, Max, Ultra y Team). Es una app aparte que te manda un brief a la mañana, mira tus apps conectadas y te avisa cuando algo necesita tu atención. Sumado al [Mapa de Claude](#/claude-mapa) y a [Agentes](#/agentes), con su prompt.
+- **Diseño ya vive dentro de Claude**: el sitio aparte claude.ai/design cierra el 14 de diciembre. Los docs compartidos ahora los puede exportar quien los recibe. Ver [Docs, planillas, slides y diseños](#/artefactos).
+- Modo voz también en **Apple Watch**.
+- Claude Code suma `claude mcp add --web` para agregar un conector a tu cuenta de claude.ai desde la terminal. Aclarado en [Claude + Gemini + Grok](#/otras-ias) que para ia-puente conviene agregarlo desde la página de conectores, porque la URL lleva el token.
+- Memoria, Proyectos, skills y tareas programadas: sin cambios desde la revisión anterior.
+
+**Prompts nuevos y mejorados:**
+- [Monetización](#/monetizacion): auditoría de la página de pago triangulada (Claude navega, Gemini mira las capturas, Grok busca quejas reales en X) y oferta de temporada de 21 días para enero y febrero, atacada por Grok y Gemini antes de salir.
+- [Agentes](#/agentes): brief diario de ventas con Claude Duet.
+- [Claude + Gemini + Grok](#/otras-ias): Gemini y Grok como compradores escépticos; benchmark rápido con números y sin cuentas inventadas.
+- [Escuela](#/escuela): estrategia del libro con comparación de tiendas y bundle; Biblioteca priorizada por potencial de venta y lista para que la citen las IA.
+- [Rutina semanal](#/rutina): el benchmark de los viernes ahora pide piezas que superaron 2 veces el promedio, con link, y conecta cada idea con un producto pago.
+
 ### 9 de diciembre de 2026: Gemini a fondo
 
 - Nueva página [Gemini a fondo: prompts](#/gemini): voz en off con acento rioplatense en AI Studio, verificación de datos con el botón "G", imágenes con Nano Banana (personaje fijo y texto en la imagen), resumen de YouTube, quizzes, Deep Research e instrucciones para tres Gems (Verificador VM, Guionista de reels y Redactor de la Escuela).

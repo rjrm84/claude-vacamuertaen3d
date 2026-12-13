@@ -25,6 +25,7 @@ Escribí `/` para ver la lista completa de tu versión. Las básicas:
 | `/memory` | Ver o editar las memorias y reglas de Claude Code |
 | `/plugin` | Ver, instalar o quitar plugins (ECC, claude-mem…) |
 | `/mcp` | Ver los servidores MCP conectados (por ejemplo, tu futuro puente con Grok y Gemini) |
+| `claude mcp add --web [nombre] [url]` | Desde la terminal, agrega un servidor MCP remoto como **conector de tu cuenta de claude.ai**: queda disponible en la app y en Claude Code (planes pagos) |
 | `/agents` | Ver y crear subagentes especializados |
 | `/hooks` | Ver las automatizaciones que corren antes o después de cada acción |
 | `/permissions` | Qué puede hacer Claude sin preguntarte |

@@ -19,6 +19,9 @@ Claude no solo responde en el chat: entrega trabajo terminado en formatos que po
 > [!TIP]
 > Si necesitás un archivo específico ("dame un PowerPoint", "un Excel"), decilo. Si no, Claude crea el formato editable de Claude, que igual se descarga en Word, Excel, PowerPoint o PDF.
 
+> [!INFO]
+> **Diseño ya está dentro de Claude.** El sitio aparte claude.ai/design cierra el 14 de diciembre de 2026: si tenías proyectos ahí, movelos o descargalos antes. Y los docs que compartís ahora los puede exportar quien los recibe (útil para mandar la propuesta del Institucional a un instituto).
+
 ## Prompts por formato
 
 ```prompt

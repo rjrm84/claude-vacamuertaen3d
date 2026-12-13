@@ -9,7 +9,8 @@ Todo lo que Claude puede hacer, ordenado por dónde lo usás y para qué te sirv
 | **App de Claude** (web, escritorio y celular) | El chat principal, con Proyectos, archivos, búsqueda web, memoria y entregables | Todo el trabajo diario |
 | **App de escritorio** | Además: navegador integrado, acceso a carpetas de tu compu y uso de la computadora (necesitan la app abierta) | Que Claude opere Meta Business Suite, tu web o apps del escritorio |
 | **App del celular** | Chat, voz y fotos | Grabar ideas por voz en el yacimiento, sacar foto a un equipo y pedir guion |
-| **Modo voz** | Hablar con Claude (también en CarPlay) | Pensar ideas manejando a la locación |
+| **Modo voz** | Hablar con Claude (también en CarPlay y en Apple Watch) | Pensar ideas manejando a la locación |
+| **Claude Duet** | App aparte (iOS, Android y claude.ai) donde Claude trabaja de forma proactiva: te manda un brief a la mañana, mira tus apps conectadas, te avisa cuando algo necesita tu atención y hace tareas en segundo plano. Usa tu memoria, skills y conectores. Planes Pro, Max, Ultra y Team | Brief diario de ventas, consultas del Institucional y comentarios que piden respuesta (ver [Agentes](#/agentes)) |
 | **Claude Code** | Agente de programación (terminal, web, escritorio) | Programar los simuladores y la web en el repo |
 | **Claude en Chrome** | Extensión que actúa en tu Chrome | Tareas en sitios donde ya tenés sesión iniciada |
 | **Claude para Google Workspace / M365** | Claude dentro de Docs, Sheets, Gmail, Excel, Word | Si trabajás planillas o documentos ahí |
@@ -42,7 +43,7 @@ Modelos vigentes (diciembre 2026, según la documentación oficial de Anthropic)
 | **Búsqueda web** | Busca información actual con fuentes | Noticias de Vaca Muerta, RIGI, precios de competidores |
 | **Investigación profunda** | Investiga muchas fuentes y arma un informe (escribí `/deep-research` o usá el botón +) | Mercado de capacitación petrolera en Argentina |
 | **Archivos** | Lee PDF, Excel, Word, imágenes, audio y video | Analizar tus métricas exportadas o un manual de equipo |
-| **Entregables** | Docs, planillas, presentaciones, diseños, tableros, pizarras | Ver [Docs, planillas, slides y diseños](#/artefactos) |
+| **Entregables** | Docs, planillas, presentaciones, diseños (Claude Design ahora vive dentro de Claude), tableros, pizarras | Ver [Docs, planillas, slides y diseños](#/artefactos) |
 | **Skills** | Recetas expertas | Ver [Skills](#/skills) |
 | **Conectores** | Acceso a tus apps | Ver [Conectores](#/conectores) |
 | **Agentes** | Varios Claude trabajando en paralelo | Benchmark de 10 cuentas a la vez |

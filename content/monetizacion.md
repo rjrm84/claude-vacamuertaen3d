@@ -86,5 +86,13 @@ Sprint de ingresos de 7 días: con lo que ya tengo (simuladores, Escuela, libro,
 Hacé un análisis de "por qué no me compran": con los comentarios de mis videos (vidIQ), las consultas de Gmail y mi página de pago, listá las 10 objeciones reales (precio, desconfianza, "no sé si me sirve", medios de pago desde Argentina). Para cada una: la respuesta exacta para la página de venta, un video corto que la derribe y una pregunta frecuente nueva.
 ```
 
+```prompt
+Auditoría de la página de pago, triangulada. 1) Abrí con el navegador integrado la página de pago de [PetroK4 / OILK4 / MAQUIN4] en vista de celular y hacé la compra hasta el último paso, sin pagar: contá clics, segundos de carga, campos y cada momento de duda. 2) Pasale a Gemini las capturas de cada paso y pedile que marque, como alguien que entra por primera vez desde un reel, qué no entiende y dónde abandonaría. 3) Pedile a Grok que busque en X de los últimos 90 días quejas reales sobre pagar productos digitales desde Argentina (tarjeta, impuestos, medios de pago) con link. 4) Cruzá las tres miradas y entregame una tabla: fricción | evidencia | cambio exacto (texto o diseño) | impacto estimado en conversión | esfuerzo. Ordená por impacto/esfuerzo y dejá escrito el texto nuevo de los 3 primeros. No toques nada en producción sin mi OK.
+```
+
+```prompt
+Oferta de temporada: enero y febrero son los meses en que más gente busca entrar a la industria. Diseñá una oferta de 21 días que junte lo que ya existe (pase anual, libro, lección gratis de la Escuela y Laburito) sin producto nuevo: nombre, promesa en una línea, qué incluye, precio en USD y en pesos, bonus con fecha de vencimiento real, garantía y meta de ventas. Entregá: página de venta, 6 reels (gancho, guion de 30 segundos y CTA), 3 mensajes para el canal de WhatsApp, 3 correos y el número que miro cada 3 días para seguir, ajustar o cortar. Antes de cerrar, pedile a Grok y a Gemini que la ataquen como compradores escépticos y corregí lo que encuentren.
+```
+
 > [!WARN]
 > Claude no te da asesoramiento financiero ni impositivo personalizado. Para facturación, impuestos y cobros desde Argentina, consultá con tu contador.

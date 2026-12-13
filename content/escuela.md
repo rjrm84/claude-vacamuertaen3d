@@ -19,7 +19,7 @@ Convertí el capítulo [X] del libro "Vaca Muerta explicada" en: 1 lección de l
 ```
 
 ```prompt
-Armá la estrategia de venta del libro: tiendas digitales donde publicarlo, precio, versión PDF, bundle con un pase de PetroK4, y 10 piezas de contenido para promocionarlo.
+Armá la estrategia de venta del libro "Vaca Muerta explicada" para que venda solo: 1) compará 4 tiendas digitales y la venta directa desde la web (comisión real, cobro desde Argentina, alcance; citá la fuente de cada dato); 2) precio de lanzamiento y precio normal, y un bundle con el pase anual que haga que el pase solo parezca caro; 3) un capítulo gratis como imán, con la secuencia de 3 correos que termina en la compra; 4) 10 piezas de contenido que saquen un dato del libro por pieza, cada una con gancho y CTA. Meta: [n] ventas por mes. Decime qué parte queda automática y cuál me pide tiempo.
 ```
 
 ## Curso pago
@@ -35,7 +35,7 @@ Antes de producir el curso, validá la demanda en 14 días: escribí la página 
 ## Biblioteca
 
 ```prompt
-Proponé 30 entradas para la Biblioteca que respondan lo que la gente busca sobre Vaca Muerta y el trabajo petrolero (con palabras clave de vidIQ). Para cada una: título, intención de búsqueda y a qué simulador o lección enlaza.
+Proponé 30 entradas para la Biblioteca que respondan lo que la gente busca sobre Vaca Muerta y el trabajo petrolero. Usá palabras clave de vidIQ y verificá con Gemini (Google y YouTube en español) que haya búsquedas reales. Para cada una: título, palabra clave principal, intención (aprender, conseguir trabajo, comprar), quién la responde hoy mejor y qué le falta, y a qué simulador, lección o producto pago enlaza. Ordená por potencial de venta, no por volumen, y escribí completa la primera con SEO y bloque de preguntas frecuentes para que la citen las IA.
 ```
 
 ## Sección datos

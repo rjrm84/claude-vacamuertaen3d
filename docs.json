@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-13",
   "quick": [
     "reels",
     "calendario",
@@ -16,7 +16,8 @@
     "monetizar",
     "benchmark",
     "ahorrar uso",
-    "Claude Code"
+    "Claude Code",
+    "Duet"
   ],
   "sections": [
     {
@@ -176,7 +177,8 @@
           "tags": [
             "automatización",
             "agentes",
-            "claude"
+            "claude",
+            "duet"
           ]
         },
         {

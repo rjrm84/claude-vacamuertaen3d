@@ -21,12 +21,15 @@ Creá una tarea programada todos los lunes a las 8:40 (hora de Argentina): traer
 ```
 
 ```prompt
-Creá una tarea programada todos los viernes a las 18:40: revisar qué publicaron mis competidores esta semana y mandarme 3 ideas para superarlos.
+Creá una tarea programada todos los viernes a las 18:40 (hora de Argentina): con vidIQ, revisá qué publicaron esta semana las cuentas de la página Auditoría de competencia. Para cada pieza que superó 2 veces el promedio de su cuenta: link, tema, gancho de los primeros 3 segundos y por qué funcionó. Después dame 3 ideas para superarlas con lo que solo yo tengo (simuladores con física real, 19 años de campo, vistas explosionadas): gancho, guion de 30 segundos y CTA a un producto pago. Sin links verificados no hay idea.
 ```
 
 ```prompt
 Creá una tarea programada el día 1 de cada mes: noticias de Vaca Muerta, RIGI e inversiones, más 20 ideas de contenido del mes y un borrador del calendario.
 ```
+
+> [!TIP]
+> Si tenés Claude Duet, dejale a él los avisos que no esperan (consultas del Institucional, problemas de cobro) y a las tareas programadas los reportes fijos. Ver [Agentes](#/agentes).
 
 ## La revisión de los domingos
 

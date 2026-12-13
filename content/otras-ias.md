@@ -70,7 +70,7 @@ Ya está construido en la carpeta `ia-puente` de este repo (instrucciones comple
 - [ ] Clave de Grok en console.x.ai, con un límite de gasto
 - [ ] En la Terminal: `cd ia-puente`, `npx wrangler login` y cargar los tres secretos (`XAI_API_KEY`, `GEMINI_API_KEY`, `ACCESS_TOKEN`)
 - [ ] `npx wrangler deploy` y copiar la URL `https://ia-puente.TU-CUENTA.workers.dev/mcp/TU_TOKEN`
-- [ ] En claude.ai: configuración de conectores → agregar conector personalizado → pegar la URL
+- [ ] En claude.ai: configuración de conectores (claude.ai/customize/connectors) → agregar conector personalizado → pegar la URL
 - [ ] En Claude Code: `claude mcp add --transport http ia-puente URL`
 
 Si preferís que lo haga Claude:
@@ -84,6 +84,9 @@ Después, con el conector andando:
 ```prompt
 Usá segunda_opinion para preguntarles a Grok y Gemini [pregunta]. Compará con tu propia respuesta, marcá en qué discrepan y verificá con búsqueda web lo que no coincida.
 ```
+
+> [!INFO]
+> Desde diciembre de 2026, Claude Code puede sumar un conector a tu cuenta de claude.ai con `claude mcp add --web`. **Para ia-puente no sirve tal cual:** tu URL lleva el token adentro y el comando rechaza direcciones que parecen tener un secreto. Agregalo desde claude.ai/customize/connectors (y en Claude Code con `--transport http`, como arriba).
 
 > [!WARN]
 > Las APIs de xAI y Google cobran por uso. Poné un límite de gasto en cada consola y un tope diario en el servidor.
@@ -126,7 +129,12 @@ El archivo [`CONTEXTO.md`](https://github.com/rjrm84/claude-vacamuertaen3d/blob/
 
 ### Cualquier IA (benchmark rápido)
 ```prompt
-[Pegar CONTEXTO.md]. Estas son cuentas que compiten conmigo: [links]. ¿Qué hacen mejor que yo? Dame 5 ideas concretas para superarlas en 30 días.
+[Pegar CONTEXTO.md]. Estas son cuentas que compiten conmigo: [links]. Para cada una abrí sus últimas 15 publicaciones y decime: las 3 con más rendimiento (link y número), qué hacen mejor que yo, qué venden y cómo lo venden. Después dame 5 acciones para superarlas en 30 días, cada una con: qué publico, qué producto pago empuja y qué número tiene que moverse. Si no podés abrir un perfil, decilo; no inventes cuentas ni cifras.
+```
+
+### Gemini y Grok como compradores escépticos
+```prompt
+[Pegar CONTEXTO.md]. Sos [un técnico de 28 años que quiere entrar a Vaca Muerta / el director de un instituto técnico de Neuquén] y nunca me compraste nada. Leé esta oferta: [texto o link]. Decime con honestidad brutal: 1) en qué segundo dejarías de leer y por qué; 2) las 3 objeciones que te frenan para pagar; 3) qué tendría que ver o leer para comprar hoy; 4) cuánto pagarías de verdad. Nada de elogios.
 ```
 
 ## Para que no se pisen
