@@ -13,7 +13,7 @@ Claude no solo responde en el chat: entrega trabajo terminado en formatos que po
 | Colores, tipografías y estilo de la marca | **Design system** | Referencia para todo lo demás |
 | Lluvia de ideas, flujo, mapa del embudo | **Pizarra (whiteboard)** | Compartible |
 | Métricas, KPIs, tablero de datos | **Tablero de datos** | Página con gráficos |
-| Animación corta | **Video/motion** o vidIQ | Video |
+| Animación corta (gráficos, textos, formas) | **Motion** (solo planes Team y Enterprise) o vidIQ | Video |
 | Una página o herramienta web | **Página publicada** | Link para compartir |
 
 > [!TIP]
@@ -21,6 +21,9 @@ Claude no solo responde en el chat: entrega trabajo terminado en formatos que po
 
 > [!INFO]
 > **Diseño ya está dentro de Claude.** El sitio aparte claude.ai/design cierra el 14 de diciembre de 2026: si tenías proyectos ahí, movelos o descargalos antes. Y los docs que compartís ahora los puede exportar quien los recibe (útil para mandar la propuesta del Institucional a un instituto).
+
+> [!INFO]
+> **Desde el 17 de diciembre de 2026 ya no son beta:** Claude Sheets (planillas editables: control de ventas, presupuestos, modelos con fórmulas), Claude Whiteboards (pizarra compartida para pensar con Claude) y Claude Motion (animaciones de gráficos y textos, solo en Team y Enterprise). Si tenés plan individual, para animar seguí usando vidIQ o Gemini.
 
 ## Prompts por formato
 
@@ -30,6 +33,10 @@ Hacé un doc con el plan de estudios completo de la Escuela de vacamuertaen3d: n
 
 ```prompt
 Armá una planilla de seguimiento de ventas: fecha, producto (PetroK4, OILK4, libro, Institucional), precio, canal de origen, país, y totales por mes con gráfico.
+```
+
+```prompt
+Armá en Claude Sheets el modelo de ingresos de vacamuertaen3d para los próximos 12 meses. Una fila por producto (pase PetroK4, pase OILK4, MAQUIN4, libro, curso de la Escuela, plan Institucional, sponsors). Columnas con fórmulas: tráfico mensual, conversión, precio en USD, ventas, ingreso, costo (comisiones de cobro, créditos de IA, hosting) y margen. Tres escenarios (pesimista, base, optimista) que cambien con una celda de supuestos, más un gráfico de ingreso acumulado. Marcá en rojo el supuesto que más mueve el resultado y decime qué experimento de esta semana lo valida. Mis números actuales: [tráfico, conversión y ventas por producto].
 ```
 
 ```prompt

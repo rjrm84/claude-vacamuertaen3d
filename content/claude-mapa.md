@@ -43,9 +43,11 @@ Modelos vigentes (diciembre 2026, según la documentación oficial de Anthropic)
 | **Búsqueda web** | Busca información actual con fuentes | Noticias de Vaca Muerta, RIGI, precios de competidores |
 | **Investigación profunda** | Investiga muchas fuentes y arma un informe (escribí `/deep-research` o usá el botón +) | Mercado de capacitación petrolera en Argentina |
 | **Archivos** | Lee PDF, Excel, Word, imágenes, audio y video | Analizar tus métricas exportadas o un manual de equipo |
-| **Entregables** | Docs, planillas, presentaciones, diseños (Claude Design ahora vive dentro de Claude), tableros, pizarras | Ver [Docs, planillas, slides y diseños](#/artefactos) |
+| **Entregables** | Docs, planillas (Claude Sheets), presentaciones, diseños (Claude Design ahora vive dentro de Claude), tableros, pizarras (Claude Whiteboards) y animaciones (Claude Motion, solo Team y Enterprise) | Ver [Docs, planillas, slides y diseños](#/artefactos) |
+| **Mover chats a un Proyecto** | Desde el menú de opciones de un chat: **Move to project** (beta en Pro, Max y Ultra; no se puede deshacer) | Ordenar en el Proyecto vacamuertaen3d los chats que empezaste sueltos |
+| **Dictado y traducción** | Dictado rápido en otras apps de la compu (beta) y traducción en voz alta entre dos personas con un solo celular (beta) | Dictar guiones mientras editás; atender a un visitante extranjero en un congreso |
 | **Skills** | Recetas expertas | Ver [Skills](#/skills) |
-| **Conectores** | Acceso a tus apps | Ver [Conectores](#/conectores) |
+| **Conectores** | Acceso a tus apps; ahora Claude también manda archivos a tus apps conectadas y los trae de ahí | Ver [Conectores](#/conectores) |
 | **Agentes** | Varios Claude trabajando en paralelo | Benchmark de 10 cuentas a la vez |
 | **Tareas programadas** | Trabajo que corre solo en la nube, aunque tu compu esté apagada (menú **Programadas**) | Reporte de los lunes, revisión de los domingos |
 | **Navegador integrado** | Claude navega y hace clics por vos | Configurar algo en tu web o en una red |

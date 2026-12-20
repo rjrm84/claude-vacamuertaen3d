@@ -7,7 +7,7 @@ Un Proyecto de Claude es una carpeta con instrucciones fijas, archivos de refere
 1. En Claude, abrí la sección **Proyectos** y creá uno nuevo con el nombre **vacamuertaen3d**.
 2. Pegá el bloque de *Instrucciones* (abajo) en las instrucciones del Proyecto. Completá lo que está entre [corchetes].
 3. Subí como archivos del Proyecto: lista de precios, textos de la web, guía de marca y logo, índice del libro, tus mejores guiones.
-4. Abrí **todos** los chats de la marca dentro del Proyecto. Un chat por tema rinde más que un chat eterno.
+4. Abrí **todos** los chats de la marca dentro del Proyecto. Un chat por tema rinde más que un chat eterno. Si arrancaste uno suelto, movelo desde sus opciones con **Move to project** (beta en Pro, Max y Ultra; no se puede deshacer).
 5. Revisá la memoria del Proyecto (ver [Memoria](#/memoria)) para decidir si se comparte con el resto de tus chats o queda separada.
 
 > [!INFO]

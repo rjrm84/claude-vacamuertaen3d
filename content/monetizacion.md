@@ -34,7 +34,7 @@ Usá las skills creator-monetization y lead-magnets-and-funnels. Con mis número
 ## Plan Institucional (el de mayor ticket)
 
 ```prompt
-Armá la propuesta del plan Institucional de vacamuertaen3d para institutos técnicos y empresas de servicios de Neuquén: qué incluye, 3 niveles de precio, retorno para el cliente y una lista de 30 prospectos con el contacto público. Dejá los correos como borradores en Gmail, sin enviar.
+Armá la propuesta del plan Institucional de vacamuertaen3d para institutos técnicos y empresas de servicios de Neuquén. Incluí: el problema del cliente en sus palabras (horas de capacitación, costo de un error en campo, rotación), qué incluye cada uno de 3 niveles con precio anual en USD y en pesos, el retorno calculado para un instituto de [n] alumnos, una prueba piloto de 30 días con criterio de éxito medible y las 5 objeciones más probables con su respuesta. Sumá una lista de 30 prospectos con el contacto público y la fuente de cada uno (sin inventar ninguno). Entregá la propuesta como doc exportable a PDF y dejá los correos como borradores en Gmail con el PDF adjunto, sin enviar.
 ```
 
 ```prompt
@@ -92,6 +92,10 @@ Auditoría de la página de pago, triangulada. 1) Abrí con el navegador integra
 
 ```prompt
 Oferta de temporada: enero y febrero son los meses en que más gente busca entrar a la industria. Diseñá una oferta de 21 días que junte lo que ya existe (pase anual, libro, lección gratis de la Escuela y Laburito) sin producto nuevo: nombre, promesa en una línea, qué incluye, precio en USD y en pesos, bonus con fecha de vencimiento real, garantía y meta de ventas. Entregá: página de venta, 6 reels (gancho, guion de 30 segundos y CTA), 3 mensajes para el canal de WhatsApp, 3 correos y el número que miro cada 3 días para seguir, ajustar o cortar. Antes de cerrar, pedile a Grok y a Gemini que la ataquen como compradores escépticos y corregí lo que encuentren.
+```
+
+```prompt
+Precio ganador, triangulado. 1) Pedile a Grok que busque en X de los últimos 60 días qué dice la gente de habla hispana sobre pagar por cursos, simuladores o capacitación petrolera (qué le parece caro, qué paga sin dudar), con link a cada post. 2) Pedile a Gemini que releve en la web y en YouTube 10 productos digitales de formación técnica en español comparables a [PetroK4 / OILK4 / pase anual] con su precio público, formato y garantía, con link. 3) Vos cruzá las dos miradas con mi precio actual [precio] y mis ventas [ventas del último mes]. Entregá una planilla: producto | precio | qué incluye | link | qué tiene que yo no tengo. Después proponé un test de precio de 14 días (dos precios o dos empaques, nunca un descuento falso), con la métrica de corte, cuántas visitas necesito para que el resultado valga y los textos exactos de la página para cada variante. Descartá cualquier dato sin link.
 ```
 
 > [!WARN]

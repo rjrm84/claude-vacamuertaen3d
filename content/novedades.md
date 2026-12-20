@@ -18,6 +18,23 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ## Historial
 
+### 20 de diciembre de 2026: revisión de los domingos
+
+**Vigencia (verificado en la documentación oficial de Anthropic):**
+- Modelos sin cambios: Opus 5.5 (recomendado), Sonnet 5.5, Haiku 5.5 y Fable 5.2.
+- **Claude Sheets, Claude Whiteboards y Claude Motion** salieron de la beta (17/12). Motion es solo para Team y Enterprise. Actualizados [Docs, planillas, slides y diseños](#/artefactos) y el [Mapa de Claude](#/claude-mapa).
+- **Conectores:** Claude ya manda archivos a tus apps conectadas y los guarda desde ellas; se pueden conectar varias cuentas de Gmail, Calendar o Drive (beta); algunos plugins se inician con tu cuenta de Claude (beta). El navegador en la nube guarda inicios de sesión (beta) y pide PIN o claves en un formulario seguro. Ver [Conectores](#/conectores).
+- **Skills:** las skills que trae un conector vienen activadas por defecto en Pro, Max y Ultra. Ver [Skills](#/skills).
+- **Proyectos:** ahora podés mover un chat suelto a un Proyecto (beta en Pro, Max y Ultra). Ver [El Proyecto](#/proyecto).
+- Dictado rápido en otras apps de la compu y traducción en voz alta entre dos personas (beta).
+- Memoria y tareas programadas: sin cambios.
+
+**Prompts nuevos y mejorados:**
+- [Docs, planillas, slides y diseños](#/artefactos): modelo de ingresos a 12 meses en Claude Sheets, con escenarios y el supuesto que más pesa.
+- [Conectores](#/conectores): kit de medios para sponsors de punta a punta (vidIQ → PDF → Drive → borradores en Gmail con adjunto); análisis de ventas de Drive calculado con código.
+- [Monetización](#/monetizacion): precio ganador triangulado (Grok mide percepción en X, Gemini releva precios comparables, Claude diseña un test de 14 días); propuesta del Institucional más exigente, con piloto medible y retorno calculado.
+- [Claude + Gemini + Grok](#/otras-ias): huecos de búsqueda en YouTube con Gemini y alerta de oportunidad semanal con Grok.
+
 ### 13 de diciembre de 2026: revisión de los domingos
 
 **Vigencia (verificado en la documentación oficial de Anthropic):**

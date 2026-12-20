@@ -137,6 +137,16 @@ El archivo [`CONTEXTO.md`](https://github.com/rjrm84/claude-vacamuertaen3d/blob/
 [Pegar CONTEXTO.md]. Sos [un técnico de 28 años que quiere entrar a Vaca Muerta / el director de un instituto técnico de Neuquén] y nunca me compraste nada. Leé esta oferta: [texto o link]. Decime con honestidad brutal: 1) en qué segundo dejarías de leer y por qué; 2) las 3 objeciones que te frenan para pagar; 3) qué tendría que ver o leer para comprar hoy; 4) cuánto pagarías de verdad. Nada de elogios.
 ```
 
+### Gemini (YouTube): huecos de búsqueda que nadie llena
+```prompt
+[Pegar CONTEXTO.md]. Buscá en YouTube en español los 20 videos con más vistas de los últimos 12 meses sobre [tema: fractura / perforación / cómo entrar a trabajar en Vaca Muerta]. Para cada uno: link, vistas, duración, fecha y la pregunta que responde. Después leé los comentarios de los 5 más vistos y listá las preguntas que la gente repite y que el video NO contesta. Esos son mis huecos: para cada uno proponé un título, un gancho de 3 segundos y el producto pago al que lleva (simulador, libro o curso). Solo datos con link; si no podés abrir algo, decilo.
+```
+
+### Grok (X): alerta de oportunidad de la semana
+```prompt
+[Pegar CONTEXTO.md]. Revisá X de los últimos 7 días en español: noticias, anuncios de inversión, búsquedas laborales y quejas sobre capacitación en Vaca Muerta. Dame las 5 conversaciones con más interacción (link, número de interacciones, tono). Para cada una: un reel que se pueda publicar en 48 horas (gancho, dato verificable con fuente y cierre que pida guardar o compartir) y una oferta concreta que se pueda colgar de esa conversación. Marcá cuál vence primero. No nombres operadoras.
+```
+
 ## Para que no se pisen
 
 - **Un agente por carpeta:** si Grok Bot está trabajando en una carpeta, no abras Claude Code en la misma a la vez.

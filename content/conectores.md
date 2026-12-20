@@ -17,6 +17,9 @@ Los conectores le dan a Claude acceso a tus apps. En vez de abrir 10 pestañas, 
 | **Claude en Chrome** | Igual, en tu Chrome | Sitios donde ya estás logueado en Chrome |
 | **Uso de la computadora** | Ver tu pantalla y usar apps de escritorio | Programas sin conector |
 
+> [!INFO]
+> **Novedades de diciembre 2026:** Claude ya puede **mandar archivos** a tus apps conectadas y **guardar archivos** que trae de ellas (por ejemplo, dejar el PDF del kit de medios en Drive). Podés conectar **más de una cuenta** de Gmail, Calendar o Drive (beta), útil si separás la cuenta personal de la de la marca. Algunos plugins se pueden iniciar con tu cuenta de Claude (beta). Y el navegador en la nube de Claude puede guardar un inicio de sesión para reusarlo (beta) y pedirte PIN o claves de API en un formulario seguro en vez de en el chat.
+
 > [!WARN]
 > Claude siempre te pide confirmación antes de enviar un correo, publicar, comprar o cambiar una configuración. Para pagos, contraseñas y datos bancarios no actúa: esos pasos los hacés vos.
 
@@ -69,7 +72,11 @@ Clona el repo de la web, revisá la configuración de Cloudflare (Workers, D1, K
 ## Drive y Sheets
 
 ```prompt
-Buscá en Drive mi planilla de ventas de pases, calculá ventas por mes, ticket promedio y de qué red vienen, y decime qué canal conviene empujar.
+Buscá en Drive mi planilla de ventas de pases y calculá con código (no a ojo): ventas por mes, ticket promedio, producto y red de origen, y qué porcentaje del ingreso viene de cada canal. Señalá el canal con mejor ingreso por hora que le dedico ([horas por red]) y el que conviene cortar. Entregá el resultado como planilla de Claude con gráfico y guardá una copia en la misma carpeta de Drive.
+```
+
+```prompt
+Kit de medios para sponsors, de punta a punta: traé de vidIQ mis métricas de los últimos 90 días (alcance, retención, seguidores por red, países y edades), armá el kit como doc de 4 páginas (quién soy, audiencia, casos, formatos y precios sugeridos con su justificación) y exportalo en PDF. Guardá el PDF en Drive, en la carpeta [carpeta], y dejá en Gmail 5 borradores a [tipo de empresa: herramientas, formación, seguridad industrial] con el PDF adjunto y un asunto distinto para cada uno. No envíes nada ni nombres operadoras.
 ```
 
 ## Conectores que podrías sumar

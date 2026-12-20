@@ -12,6 +12,7 @@ Listame las skills que tengo instaladas, agrupadas por para qué sirven en vacam
 ```
 
 - Para activarlas, desactivarlas, compartirlas o subir nuevas, entrá a la página **Plugins** (menú lateral o claude.ai/plugins). Ahí conviven skills, conectores y plugins, con filtros para ver cada tipo. Los plugins públicos vienen marcados como *Verified* o *Community*.
+- Desde diciembre de 2026, las skills que trae un conector (servidor MCP) vienen **activadas por defecto** en los planes Pro, Max y Ultra. Si un conector suma skills que no usás, las apagás desde la misma página.
 
 ## Cómo invocarlas
 
