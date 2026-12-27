@@ -119,12 +119,12 @@ El archivo [`CONTEXTO.md`](https://github.com/rjrm84/claude-vacamuertaen3d/blob/
 
 ### Gemini (YouTube y video)
 ```prompt
-[Pegar CONTEXTO.md]. Analizá este video de YouTube: [link]. Dame la estructura segundo a segundo, el hook, los momentos de mayor retención probable y 5 ideas para un video mejor para mi canal. Respondé en una tabla.
+[Pegar CONTEXTO.md]. Analizá este video de YouTube: [link]. Dame en una tabla la estructura segundo a segundo (qué se ve, qué se dice, qué recurso visual usa), el gancho de los primeros 3 segundos y por qué funciona, los 3 momentos donde probablemente se va la gente y por qué, y cómo vende o lleva a un producto (si lo hace). Después dame 5 ideas para hacer un video mejor en mi canal: título, gancho, el dato técnico que yo puedo mostrar en 3D y ellos no, y el producto pago al que lleva. Si no podés ver el video completo, decilo.
 ```
 
 ### Grok (tiempo real en X)
 ```prompt
-[Pegar CONTEXTO.md]. ¿Qué se está diciendo hoy en X sobre Vaca Muerta, fractura, RIGI e inversiones petroleras en Argentina? Dame las 10 conversaciones más activas con links, el tono y 3 ángulos de video que nadie está cubriendo.
+[Pegar CONTEXTO.md]. ¿Qué se está diciendo hoy en X sobre Vaca Muerta, fractura, RIGI, empleo e inversiones petroleras en Argentina? Dame las 10 conversaciones más activas con link, cantidad de interacciones y tono, y separá lo que es dato verificable de lo que es opinión o rumor. Después dame 3 ángulos de video que nadie está cubriendo: gancho de 3 segundos, el dato con su fuente y el producto pago (simulador, libro o curso) al que lleva. No nombres operadoras y no inventes posts.
 ```
 
 ### Cualquier IA (benchmark rápido)
@@ -145,6 +145,11 @@ El archivo [`CONTEXTO.md`](https://github.com/rjrm84/claude-vacamuertaen3d/blob/
 ### Grok (X): alerta de oportunidad de la semana
 ```prompt
 [Pegar CONTEXTO.md]. Revisá X de los últimos 7 días en español: noticias, anuncios de inversión, búsquedas laborales y quejas sobre capacitación en Vaca Muerta. Dame las 5 conversaciones con más interacción (link, número de interacciones, tono). Para cada una: un reel que se pueda publicar en 48 horas (gancho, dato verificable con fuente y cierre que pida guardar o compartir) y una oferta concreta que se pueda colgar de esa conversación. Marcá cuál vence primero. No nombres operadoras.
+```
+
+### Gemini + Grok: validar un producto físico antes de imprimirlo
+```prompt
+[Pegar CONTEXTO.md]. Estoy por vender como merch una maqueta imprimible de [equipo genérico: aparato de bombeo / equipo de perforación / árbol de Navidad de pozo] con mi logo. Gemini: buscá en la web y en tiendas en español 10 productos parecidos (maquetas, réplicas, llaveros de la industria petrolera), con link, precio y reseñas, y decime qué se queja la gente. Grok: buscá en X de los últimos 90 días quién muestra o pide este tipo de objetos (regalos de fin de obra, escritorio, egresados), con link. Con eso, decime si lo vendo, a qué precio y en qué formato (unidad, kit para egresados, regalo corporativo). Solo datos con link.
 ```
 
 ## Para que no se pisen

@@ -18,7 +18,7 @@ Los conectores le dan a Claude acceso a tus apps. En vez de abrir 10 pestañas, 
 | **Uso de la computadora** | Ver tu pantalla y usar apps de escritorio | Programas sin conector |
 
 > [!INFO]
-> **Novedades de diciembre 2026:** Claude ya puede **mandar archivos** a tus apps conectadas y **guardar archivos** que trae de ellas (por ejemplo, dejar el PDF del kit de medios en Drive). Podés conectar **más de una cuenta** de Gmail, Calendar o Drive (beta), útil si separás la cuenta personal de la de la marca. Algunos plugins se pueden iniciar con tu cuenta de Claude (beta). Y el navegador en la nube de Claude puede guardar un inicio de sesión para reusarlo (beta) y pedirte PIN o claves de API en un formulario seguro en vez de en el chat.
+> **Novedades de diciembre 2026:** Claude ya puede **mandar archivos** a tus apps conectadas y **guardar archivos** que trae de ellas (por ejemplo, dejar el PDF del kit de medios en Drive); desde el 18/12 ya no es beta. Podés conectar **más de una cuenta** de Gmail, Calendar o Drive (beta), útil si separás la cuenta personal de la de la marca. Algunos plugins se pueden iniciar con tu cuenta de Claude (beta). Y el navegador en la nube de Claude puede guardar un inicio de sesión para reusarlo (beta) y pedirte PIN o claves de API en un formulario seguro en vez de en el chat.
 
 > [!WARN]
 > Claude siempre te pide confirmación antes de enviar un correo, publicar, comprar o cambiar una configuración. Para pagos, contraseñas y datos bancarios no actúa: esos pasos los hacés vos.

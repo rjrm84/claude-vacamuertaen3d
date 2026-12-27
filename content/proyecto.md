@@ -66,6 +66,17 @@ Un nombre claro te ahorra pestañas y búsquedas:
 > [!TIP]
 > Cuando un chat se hace muy largo, pedí "Resumime en 10 líneas lo decidido y lo pendiente", abrí un chat nuevo en el Proyecto y pegá el resumen. Rinde más y gasta menos.
 
+## Proyectos que se hablan entre sí (beta)
+
+Desde el 22 de diciembre de 2026, un Proyecto le puede mandar un mensaje a otro de tus Proyectos y traer la respuesta (beta en Pro, Max y Ultra). La primera vez te pide permiso ("Allow once" o "Always allow") y lo podés apagar en la configuración de cada Proyecto. Sirve si separás la marca en dos o tres Proyectos (por ejemplo **Redes**, **Ventas** e **Institucional**) para que cada uno tenga instrucciones cortas, sin perder la coordinación.
+
+> [!TIP]
+> No lo partas de más: con un Proyecto principal y, como mucho, uno de ventas alcanza. Cada mensaje entre Proyectos consume uso como un chat más.
+
+```prompt
+Desde este Proyecto de Redes, preguntale al Proyecto de Ventas: 1) qué producto vendió más y cuál menos en los últimos 14 días; 2) qué objeción se repitió en las consultas; 3) qué oferta tiene fecha de vencimiento esta semana. Con esa respuesta, armá el plan de 5 reels de la semana: cada reel empuja un producto concreto, responde una objeción real y cierra con un CTA medible (link con UTM o palabra clave en comentarios). Al final, mandale al Proyecto de Ventas la lista de CTA para que mida cuál convirtió. No publiques nada sin mi OK.
+```
+
 ## Actualizar el Proyecto
 
 ```prompt

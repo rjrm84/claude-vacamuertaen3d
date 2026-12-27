@@ -13,7 +13,7 @@
 | **Conector** | Acceso de Claude a una app tuya (vidIQ, Gmail, GitHub…) |
 | **Agente** | Otra instancia de Claude que hace una parte del trabajo en paralelo |
 | **Tarea programada** | Pedido que Claude ejecuta solo en un horario, en la nube (menú Programadas) |
-| **Modelo** | La versión de Claude (hoy: Opus 5.5, Sonnet 5.5, Haiku 5.5, Fable 5.2) |
+| **Modelo** | La versión de Claude (hoy: Opus 5.6, Sonnet 5.6, Haiku 5.5, Fable 5.2) |
 | **Contexto** | Todo lo que Claude tiene presente en un chat |
 | **Entregable / artefacto** | Doc, planilla, slides o diseño que Claude crea y podés editar |
 | **Claude Code** | El agente de programación de Claude |

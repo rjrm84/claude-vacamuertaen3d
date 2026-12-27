@@ -46,7 +46,7 @@ Listame mis tareas programadas, cuándo corren y para qué sirven. Proponé cuá
 
 ## Claude Duet: el socio que te avisa solo
 
-Claude Duet salió de la vista previa en diciembre de 2026. Es una app aparte (iOS, Android y claude.ai) con una sola conversación: Claude mira tus apps conectadas, te manda un brief a la mañana y te escribe cuando algo necesita tu atención. Trae tu memoria, skills y conectores, así que casi no hay que configurar nada. Está en los planes Pro, Max, Ultra y Team.
+Claude Duet salió de la vista previa en diciembre de 2026. Es una app aparte (iOS, Android y claude.ai) con una sola conversación: Claude mira tus apps conectadas, te manda un brief a la mañana y te escribe cuando algo necesita tu atención. Trae tu memoria, skills y conectores, así que casi no hay que configurar nada. Está en los planes Pro, Max, Ultra y Team. Desde el 21/12 podés elegir el modelo y el nivel de esfuerzo de Duet (en Team, si tu organización lo permite): Sonnet 5.6 con esfuerzo bajo para el brief diario rinde y gasta menos; Opus 5.6 solo para lo que decide plata.
 
 | Tareas programadas | Claude Duet |
 | --- | --- |

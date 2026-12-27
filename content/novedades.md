@@ -18,6 +18,23 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ## Historial
 
+### 27 de diciembre de 2026: revisión de los domingos
+
+**Vigencia (verificado en la documentación oficial de Anthropic):**
+- **Modelos nuevos: Opus 5.6 y Sonnet 5.6** (21/12), en todos los planes pagos; en el gratis, solo Sonnet 5.6. Opus 5.6 trabaja horas casi sin supervisión y mejoró en gráficos, diagramas y diseños 3D; Sonnet 5.6 siempre piensa antes de responder. Cuestan lo mismo que los 5.5, que siguen disponibles. Opus 5.6 pasa a ser el recomendado. Actualizados el [Mapa de Claude](#/claude-mapa) y el [Glosario](#/glosario).
+- **Claude 3D Builds (beta en Pro, Max y Ultra):** describís un objeto y Claude diseña un modelo 3D para imprimir, con exportación en STL, 3MF o STEP. Sumado a [Docs, planillas, slides y diseños](#/artefactos) con un prompt de merch para el Taller 3D.
+- **Proyectos que se hablan (beta en Pro, Max y Ultra, 22/12):** un Proyecto le puede mandar mensajes a otro. Explicado en [El Proyecto](#/proyecto), con prompt Redes ↔ Ventas.
+- **Claude Duet:** ahora elegís modelo y nivel de esfuerzo. Ver [Agentes](#/agentes).
+- **Conectores:** mandar y guardar archivos en tus apps conectadas ya no es beta (18/12). Ver [Conectores](#/conectores).
+- Memoria, skills y tareas programadas: sin cambios.
+- No había `ideas.md` para incorporar.
+
+**Prompts nuevos y mejorados:**
+- [Monetización](#/monetizacion): balance 2026 y plan de ingresos 2027 por trimestre, calculado con código y triangulado con Gemini (creadores que ya monetizan) y Grok (temas que crecen en X).
+- [Docs, planillas, slides y diseños](#/artefactos): maqueta imprimible de un aparato de bombeo genérico con la vaca fósil, con costo, precio y reel; y más exigentes el plan de la Escuela, la planilla de ventas (con alertas por canal), la presentación del Institucional (con piloto medible y revisión de Gemini) y las landings (una hipótesis por opción).
+- [El Proyecto](#/proyecto): Proyecto de Redes que le consulta al de Ventas y arma los reels de la semana con CTA medibles.
+- [Claude + Gemini + Grok](#/otras-ias): validar un producto físico antes de imprimirlo; análisis de video de Gemini y pulso de X de Grok ahora separan datos de rumores y llevan a un producto pago.
+
 ### 20 de diciembre de 2026: revisión de los domingos
 
 **Vigencia (verificado en la documentación oficial de Anthropic):**

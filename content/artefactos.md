@@ -14,6 +14,7 @@ Claude no solo responde en el chat: entrega trabajo terminado en formatos que po
 | Lluvia de ideas, flujo, mapa del embudo | **Pizarra (whiteboard)** | Compartible |
 | Métricas, KPIs, tablero de datos | **Tablero de datos** | Página con gráficos |
 | Animación corta (gráficos, textos, formas) | **Motion** (solo planes Team y Enterprise) o vidIQ | Video |
+| Objeto para imprimir en 3D (merch, maqueta, soporte) | **Claude 3D Builds** (beta en Pro, Max y Ultra) | STL, 3MF o STEP |
 | Una página o herramienta web | **Página publicada** | Link para compartir |
 
 > [!TIP]
@@ -25,14 +26,17 @@ Claude no solo responde en el chat: entrega trabajo terminado en formatos que po
 > [!INFO]
 > **Desde el 17 de diciembre de 2026 ya no son beta:** Claude Sheets (planillas editables: control de ventas, presupuestos, modelos con fórmulas), Claude Whiteboards (pizarra compartida para pensar con Claude) y Claude Motion (animaciones de gráficos y textos, solo en Team y Enterprise). Si tenés plan individual, para animar seguí usando vidIQ o Gemini.
 
+> [!INFO]
+> **Nuevo (21/12/2026): Claude 3D Builds, en beta.** Describís un objeto (podés sumar foto o boceto y medidas) y Claude diseña un modelo 3D que podés ajustar, probar y exportar: **STL** (solo forma), **3MF** (con colores y ajustes de impresión) o **STEP** (para otros programas de CAD). Necesita activada la opción de crear y editar archivos en Configuración > Capacidades. Un diseño tarda varios minutos y gasta más uso que un chat. Las simulaciones de resistencia son estimaciones: nada que pueda lastimar a alguien si se rompe sin revisión de un profesional.
+
 ## Prompts por formato
 
 ```prompt
-Hacé un doc con el plan de estudios completo de la Escuela de vacamuertaen3d: niveles, lecciones, duración, qué es gratis y qué es pago, y el simulador que cierra cada lección.
+Hacé un doc con el plan de estudios completo de la Escuela de vacamuertaen3d: niveles, lecciones, duración, qué es gratis y qué es pago, y el simulador que cierra cada lección. Para cada nivel: el resultado concreto que logra el alumno (qué sabe hacer al terminar), la lección gratis que funciona de anzuelo, el punto exacto donde aparece la oferta paga y el certificado o prueba que justifica pagar. Compará con los 3 cursos en español del nicho que más se venden (con link) y marcá qué tengo que ellos no tienen. Cerrá con la lección que conviene grabar primero por potencial de venta.
 ```
 
 ```prompt
-Armá una planilla de seguimiento de ventas: fecha, producto (PetroK4, OILK4, libro, Institucional), precio, canal de origen, país, y totales por mes con gráfico.
+Armá en Claude Sheets una planilla de seguimiento de ventas: fecha, producto (PetroK4, OILK4, MAQUIN4, libro, Institucional), precio en USD, medio de pago, canal de origen (reel, WhatsApp, correo, búsqueda), pieza de contenido que la trajo y país. Con fórmulas: totales por mes y por canal, ticket promedio, producto estrella del mes y una alerta en rojo si un canal cae más de 30 % contra el mes anterior. Sumá un gráfico de ingreso por canal. Dejala lista para que la tarea de los lunes la lea.
 ```
 
 ```prompt
@@ -40,11 +44,11 @@ Armá en Claude Sheets el modelo de ingresos de vacamuertaen3d para los próximo
 ```
 
 ```prompt
-Hacé una presentación de 10 slides para vender el plan Institucional a institutos técnicos: problema, solución, demo de los simuladores, resultados, planes y precios, próximos pasos.
+Hacé una presentación de 10 slides para vender el plan Institucional al director de un instituto técnico: el problema en sus palabras (alumnos que egresan sin haber visto un equipo), la solución, demo de los simuladores con capturas, un piloto de 30 días con resultado medible, comparación de costo contra una práctica presencial, planes y precios, objeciones frecuentes con su respuesta y un único próximo paso con fecha. Antes de cerrarla, pedile a Gemini que la lea como director escéptico y corregí lo que marque.
 ```
 
 ```prompt
-Diseñá 3 opciones de landing para el pase de PetroK4, en mi estilo, pensadas para celular, con prueba social y un CTA único.
+Diseñá 3 opciones de landing para el pase de PetroK4, en mi estilo, pensadas para celular, con prueba social real (sin testimonios inventados) y un CTA único. Cada opción prueba una promesa distinta (entrar a la industria / practicar sin riesgo / prepararte para la entrevista). Para cada una decime qué hipótesis prueba y qué métrica la define, y cuál publicarías primero.
 ```
 
 ```prompt
@@ -57,6 +61,10 @@ Armá una pizarra con el embudo completo de vacamuertaen3d: de cada red al imán
 
 ```prompt
 Hacé un tablero de datos con la producción de Vaca Muerta de los últimos 12 meses (fuentes oficiales citadas) para publicar en la sección datos de la web.
+```
+
+```prompt
+Usá Claude 3D Builds para diseñar un modelo de escritorio imprimible de un aparato de bombeo genérico (sin marcas ni modelos comerciales) con la vaca fósil en relieve en la base: [altura en cm], que se imprima sin soportes en una impresora FDM común y con el balancín que se mueva a mano. Exportalo en 3MF con colores. Después armame: costo estimado de impresión por unidad, precio de venta sugerido como merch del Taller 3D o regalo a sponsors, 3 fotos de producto que tengo que sacar y el guion de un reel de 20 segundos mostrando cómo se imprime. Marcá cualquier parte frágil.
 ```
 
 ## Editar lo que ya existe

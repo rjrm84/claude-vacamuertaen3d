@@ -10,7 +10,7 @@ Todo lo que Claude puede hacer, ordenado por dónde lo usás y para qué te sirv
 | **App de escritorio** | Además: navegador integrado, acceso a carpetas de tu compu y uso de la computadora (necesitan la app abierta) | Que Claude opere Meta Business Suite, tu web o apps del escritorio |
 | **App del celular** | Chat, voz y fotos | Grabar ideas por voz en el yacimiento, sacar foto a un equipo y pedir guion |
 | **Modo voz** | Hablar con Claude (también en CarPlay y en Apple Watch) | Pensar ideas manejando a la locación |
-| **Claude Duet** | App aparte (iOS, Android y claude.ai) donde Claude trabaja de forma proactiva: te manda un brief a la mañana, mira tus apps conectadas, te avisa cuando algo necesita tu atención y hace tareas en segundo plano. Usa tu memoria, skills y conectores. Planes Pro, Max, Ultra y Team | Brief diario de ventas, consultas del Institucional y comentarios que piden respuesta (ver [Agentes](#/agentes)) |
+| **Claude Duet** | App aparte (iOS, Android y claude.ai) donde Claude trabaja de forma proactiva: te manda un brief a la mañana, mira tus apps conectadas, te avisa cuando algo necesita tu atención y hace tareas en segundo plano. Usa tu memoria, skills y conectores; ahora elegís modelo y nivel de esfuerzo. Planes Pro, Max, Ultra y Team | Brief diario de ventas, consultas del Institucional y comentarios que piden respuesta (ver [Agentes](#/agentes)) |
 | **Claude Code** | Agente de programación (terminal, web, escritorio) | Programar los simuladores y la web en el repo |
 | **Claude en Chrome** | Extensión que actúa en tu Chrome | Tareas en sitios donde ya tenés sesión iniciada |
 | **Claude para Google Workspace / M365** | Claude dentro de Docs, Sheets, Gmail, Excel, Word | Si trabajás planillas o documentos ahí |
@@ -18,14 +18,17 @@ Todo lo que Claude puede hacer, ordenado por dónde lo usás y para qué te sirv
 
 ## Los modelos: cuál elegir
 
-Modelos vigentes (diciembre 2026, según la documentación oficial de Anthropic): **Opus 5.5**, **Sonnet 5.5**, **Haiku 5.5** y **Fable 5.2**.
+Modelos vigentes (fines de diciembre 2026, según la documentación oficial de Anthropic): **Opus 5.6** y **Sonnet 5.6** (nuevos desde el 21/12), **Haiku 5.5** y **Fable 5.2**. Opus 5.5 y Sonnet 5.5 siguen disponibles y cuestan lo mismo que los 5.6.
 
 | Modelo | Cuándo usarlo |
 | --- | --- |
-| **Opus 5.5** (el recomendado para casi todo) | Estrategia, código difícil, física del simulador, modo exigente, trabajos largos con agentes |
-| **Sonnet 5.5** | El mejor equilibrio velocidad/calidad: guiones, planes, producción en serie |
+| **Opus 5.6** (el recomendado para casi todo) | Estrategia, código difícil, física del simulador, modo exigente y trabajos de horas con agentes casi sin supervisión. Mejoró en gráficos, diagramas y diseños 3D |
+| **Sonnet 5.6** | El mejor equilibrio velocidad/calidad: guiones, planes, producción en serie. Siempre piensa antes de responder |
 | **Haiku 5.5** | El más rápido: captions, correcciones, traducciones, resúmenes, clasificar comentarios |
 | **Fable 5.2** (gama Mythos) | Razonamiento muy exigente y tareas largas de varios pasos, si tu plan lo incluye |
+
+> [!INFO]
+> Opus 5.6 y Sonnet 5.6 están en todos los planes pagos (en el plan gratis, solo Sonnet 5.6). Ahora estiman mejor cuánto les va a llevar un trabajo: pedile "decime cuánto tarda antes de arrancar" en los encargos grandes.
 
 > [!TIP]
 > Podés cambiar de modelo en medio de un chat. Estrategia con Opus o Fable y producción en serie con Sonnet o Haiku: rinde más y gasta menos.
@@ -43,7 +46,9 @@ Modelos vigentes (diciembre 2026, según la documentación oficial de Anthropic)
 | **Búsqueda web** | Busca información actual con fuentes | Noticias de Vaca Muerta, RIGI, precios de competidores |
 | **Investigación profunda** | Investiga muchas fuentes y arma un informe (escribí `/deep-research` o usá el botón +) | Mercado de capacitación petrolera en Argentina |
 | **Archivos** | Lee PDF, Excel, Word, imágenes, audio y video | Analizar tus métricas exportadas o un manual de equipo |
-| **Entregables** | Docs, planillas (Claude Sheets), presentaciones, diseños (Claude Design ahora vive dentro de Claude), tableros, pizarras (Claude Whiteboards) y animaciones (Claude Motion, solo Team y Enterprise) | Ver [Docs, planillas, slides y diseños](#/artefactos) |
+| **Entregables** | Docs, planillas (Claude Sheets), presentaciones, diseños (Claude Design ahora vive dentro de Claude), tableros, pizarras (Claude Whiteboards), animaciones (Claude Motion, solo Team y Enterprise) y modelos 3D imprimibles (Claude 3D Builds, beta) | Ver [Docs, planillas, slides y diseños](#/artefactos) |
+| **Claude 3D Builds** (beta en Pro, Max y Ultra) | Describís un objeto y Claude diseña un modelo 3D que podés ajustar y exportar en STL, 3MF o STEP para imprimir | Merchandising del Taller 3D, maquetas de equipos genéricos para charlas y regalos a sponsors |
+| **Proyectos que se hablan** | Un Proyecto le puede mandar mensajes a otro y traer la respuesta (beta en Pro, Max y Ultra; la primera vez te pide permiso) | Que el Proyecto de redes le pregunte al de ventas qué producto empujar esta semana |
 | **Mover chats a un Proyecto** | Desde el menú de opciones de un chat: **Move to project** (beta en Pro, Max y Ultra; no se puede deshacer) | Ordenar en el Proyecto vacamuertaen3d los chats que empezaste sueltos |
 | **Dictado y traducción** | Dictado rápido en otras apps de la compu (beta) y traducción en voz alta entre dos personas con un solo celular (beta) | Dictar guiones mientras editás; atender a un visitante extranjero en un congreso |
 | **Skills** | Recetas expertas | Ver [Skills](#/skills) |
