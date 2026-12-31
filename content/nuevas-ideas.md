@@ -2,6 +2,9 @@
 
 Ideas que salen de la auditoría y de lo que ya tenés construido. Están ordenadas de más rápidas a más ambiciosas, cada una con su prompt para arrancar. La mayoría reutiliza piezas que ya existen en tus repos.
 
+> [!INFO]
+> Los temas de investigación están en [Papers 2027: uno por mes](#/papers).
+
 ## Esta semana (rápidas)
 
 | Idea | Por qué | Esfuerzo |

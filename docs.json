@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-31",
   "quick": [
     "reels",
     "calendario",
@@ -57,6 +57,18 @@
             "ideas",
             "negocio",
             "monetizar"
+          ]
+        },
+        {
+          "id": "papers",
+          "file": "papers.md",
+          "title": "Papers 2027: uno por mes",
+          "icon": "📄",
+          "desc": "Seis temas para investigar y divulgar: tres de Argentina y tres de Venezuela.",
+          "tags": [
+            "ideas",
+            "papers",
+            "investigación"
           ]
         },
         {

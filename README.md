@@ -6,7 +6,7 @@ Documentación completa para usar Claude en vacamuertaen3d: prompts listos, skil
 
 ## Qué incluye
 
-- 23 páginas de guía, en `content/`
+- 35 páginas de guía, en `content/`
 - Buscador (Ctrl K), temas, biblioteca de prompts y armador de prompts
 - Banco de ideas y de links de la competencia para el benchmark
 - `CONTEXTO.md`: resumen de la marca para pegar en cualquier IA (Gemini, Grok, ChatGPT)

@@ -18,6 +18,10 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ## Historial
 
+### 31 de diciembre de 2026: papers 2027
+
+- Página nueva [Papers 2027: uno por mes](#/papers): seis temas de enero a junio, tres de Argentina y tres de Venezuela, con la pregunta, los datos, los cuidados y cómo divulgar cada uno.
+
 ### 27 de diciembre de 2026: revisión de los domingos
 
 **Vigencia (verificado en la documentación oficial de Anthropic):**
