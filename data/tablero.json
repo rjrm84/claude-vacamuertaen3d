@@ -8,7 +8,7 @@
   "mediana_reels_31_1": 10000,
   "mediana_reels_31_3": 30000,
   "ventas_enero": 8,
-  "visitas_mes": 20000
+  "visitas_semana": 200
  },
  "seguidores": {
   "instagram": {
@@ -61,7 +61,24 @@
   }
  },
  "web": {
-  "dato": "15.800 vistas en los 30 días hasta el 29/12 (muestra de Cloudflare). De esas, 8.600 en /laburito/ y 200 en /curso/."
+  "semanas": [
+   {
+    "hasta": "2026-12-29",
+    "paginas": {
+     "/laburito/": 55,
+     "/simuladores/": 11,
+     "/curso/": 3,
+     "/curso/oficios/": 3,
+     "/empezar/": 3,
+     "/kit/": 3,
+     "/simuladores/c4mpus/": 3,
+     "/libro/": 2,
+     "/pack/": 2,
+     "/curso/oficios/administrativo/": 1,
+     "/cursos/": 1
+    }
+   }
+  ]
  },
  "ventas": [
   {

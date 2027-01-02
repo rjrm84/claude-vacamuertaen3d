@@ -10,7 +10,7 @@ Actualizado el **2/1**. Se actualiza una vez por día.
 | Nuevos por día desde el 1/1 | 59 | 100 (700 por semana) | 🔴 abajo |
 | Mediana de vistas de los reels nuevos (4) | 2.616 | 10.000 al 31/1 y 30.000 al 31/3 | se mide a los 7 días de cada reel |
 | Ventas de enero | 0 · $ 0 | 8 ventas (propuesta) | 🔴 abajo |
-| Visitas a la web en el mes | sin medición diaria | 20.000 (propuesta) | falta reconectar Cloudflare |
+| Visitas a la web (7 días al 29/12) | 87 | 200 por semana (propuesta) | 🔴 abajo |
 
 ## Seguidores de Instagram contra la meta
 
@@ -75,10 +75,28 @@ Ojo al comparar: los reels tienen distinta antigüedad. La comparación justa es
 
 Ventas revisadas hasta el 2/1.
 
-## Web y Play Store
+## Visitas a la web
 
-- **Web:** 15.800 vistas en los 30 días hasta el 29/12 (muestra de Cloudflare). De esas, 8.600 en /laburito/ y 200 en /curso/.
-- **Play Store:** Todavía no hay ventas ni descargas medidas. PETROK4 y MAQUIN4 están en revisión para salir al público en Play.
+Una visita es una pestaña que abrió la página. Se actualiza los lunes.
+
+| Página | 7 días al 29/12 |
+|---|---|
+| /laburito/ | 55 |
+| /simuladores/ | 11 |
+| /curso/ | 3 |
+| /curso/oficios/ | 3 |
+| /empezar/ | 3 |
+| /kit/ | 3 |
+| /simuladores/c4mpus/ | 3 |
+| /libro/ | 2 |
+| /pack/ | 2 |
+| /curso/oficios/administrativo/ | 1 |
+| /cursos/ | 1 |
+| **Total** | 87 |
+
+## Play Store
+
+Todavía no hay ventas ni descargas medidas. PETROK4 y MAQUIN4 están en revisión para salir al público en Play.
 
 ## Qué decidir con esto
 
