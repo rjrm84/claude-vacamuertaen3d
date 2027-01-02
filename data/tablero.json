@@ -7,8 +7,7 @@
   "por_semana": 700,
   "mediana_reels_31_1": 10000,
   "mediana_reels_31_3": 30000,
-  "ventas_enero": 8,
-  "visitas_semana": 200
+  "ventas_enero": 8
  },
  "seguidores": {
   "instagram": {
@@ -76,7 +75,8 @@
      "/pack/": 2,
      "/curso/oficios/administrativo/": 1,
      "/cursos/": 1
-    }
+    },
+    "etiqueta": "29/12, desde la tarde"
    }
   ]
  },

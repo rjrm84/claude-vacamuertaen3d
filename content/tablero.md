@@ -10,7 +10,7 @@ Actualizado el **2/1**. Se actualiza una vez por día.
 | Nuevos por día desde el 1/1 | 59 | 100 (700 por semana) | 🔴 abajo |
 | Mediana de vistas de los reels nuevos (4) | 2.616 | 10.000 al 31/1 y 30.000 al 31/3 | se mide a los 7 días de cada reel |
 | Ventas de enero | 0 · $ 0 | 8 ventas (propuesta) | 🔴 abajo |
-| Visitas a la web (7 días al 29/12) | 87 | 200 por semana (propuesta) | 🔴 abajo |
+| Visitas a las páginas de venta (29/12, desde la tarde) | 87 | se fija con la primera semana completa (11/1) | todavía sin comparación |
 
 ## Seguidores de Instagram contra la meta
 
@@ -77,9 +77,11 @@ Ventas revisadas hasta el 2/1.
 
 ## Visitas a la web
 
-Una visita es una pestaña que abrió la página. Se actualiza los lunes.
+Cuenta solo las páginas que venden (no la portada ni todo el sitio). Una visita es una pestaña que abrió la página. El contador arrancó el 29/12 a la tarde, así que la primera semana completa es la del 4 al 10/1. Se actualiza los lunes.
 
-| Página | 7 días al 29/12 |
+Como referencia, el sitio entero tuvo unas 15.800 vistas de página en los 30 días al 29/12 (Cloudflare, estimado por muestra). Mide otra cosa: no se compara con la tabla.
+
+| Página | 29/12, desde la tarde |
 |---|---|
 | /laburito/ | 55 |
 | /simuladores/ | 11 |
