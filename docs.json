@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "quick": [
+    "tablero",
     "reels",
     "calendario",
     "competencia",
@@ -32,6 +33,18 @@
           "desc": "Qué es esta guía y cómo usarla en 10 minutos.",
           "tags": [
             "empezar"
+          ]
+        },
+        {
+          "id": "tablero",
+          "file": "tablero.md",
+          "title": "Tablero de crecimiento",
+          "icon": "📈",
+          "desc": "Seguidores, reels, ventas y metas, día por día.",
+          "tags": [
+            "métricas",
+            "redes",
+            "monetizar"
           ]
         },
         {

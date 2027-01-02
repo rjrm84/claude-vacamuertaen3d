@@ -18,6 +18,8 @@ Revisá la guía claude-vacamuertaen3d como en la revisión de los domingos, per
 
 ## Historial
 
+- **2/1/2027:** página nueva «Tablero de crecimiento» (seguidores, reels, ventas y metas).
+
 ### 31 de diciembre de 2026: papers 2027
 
 - Página nueva [Papers 2027: uno por mes](#/papers): seis temas de enero a junio, tres de Argentina y tres de Venezuela, con la pregunta, los datos, los cuidados y cómo divulgar cada uno.
